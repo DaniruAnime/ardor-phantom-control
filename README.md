@@ -13,7 +13,7 @@
 - **reverse-engineering/resources/** — извлечённые XML-строки и конфигурация оригинального приложения.
 - **reverse-engineering/REVERSE_ENGINEERING_REPORT.md** — подробный отчёт о формате обмена данными с мышью.
 - **reverse-engineering/MUSEEMBER_REVIEW_NOTES.md** — дополнительные результаты проверки и исправлений.
-- **releases/** — собранный wheel-пакет Python.
+- **releases/** — ранее собранные wheel-пакеты Python.
 
 В репозитории хранятся текстовые результаты анализа. Оригинальные EXE- и DLL-файлы производителя сюда не включены.
 
@@ -78,6 +78,12 @@ pytest -q
 2. Посмотрите документы в **app/phantom-control/docs/** — там объяснены отдельные настройки.
 3. Для подробностей о протоколе и адресах памяти откройте **reverse-engineering/REVERSE_ENGINEERING_REPORT.md**.
 4. Дополнительные замечания и история исправлений собраны в **reverse-engineering/MUSEEMBER_REVIEW_NOTES.md**.
+
+## Лицензия
+
+Оригинальный код программы, тесты и документация в **app/phantom-control/**, а также корневые **README.md** и **CONTRIBUTING.md** распространяются по лицензии **MIT**. Полный текст находится в [LICENSE](LICENSE).
+
+Важно: MIT не распространяется на каталог **reverse-engineering/** и на ранее собранный wheel из **releases/**. В этих каталогах есть OEM-материалы и результаты анализа, права на которые нельзя автоматически передать под лицензией проекта. Подробное разграничение приведено в [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 ## Важные предостережения
 
