@@ -1,73 +1,86 @@
-# PortDrv MuseEmber — проверка и продолжение
+# Дополнительная проверка проекта и контрольной сборки
 
-## DPI Effect — семантика восстановлена
+Здесь собраны дополнительные результаты анализа оригинального драйвера, а также заметки о последних исправлениях Linux-приложения.
 
-- EEPROM `0x4C`: mode; `0=OFF`, `1=Steady`, `2=Breathing`.
-- EEPROM `0x4E`: brightness code; OEM lookup table at `0x005DB560`:
-  `10 1E 3C 5A 80 96 B4 D2 E6 FF` (UI levels 1–10).
-- EEPROM `0x50`: raw speed byte; actual allowed range and units remain unknown.
-- Complement bytes follow `(0x55 - value) & 0xFF`.
-- OEM OFF path writes only `00 55` at `0x4C..0x4D`; active mode writes all six bytes.
-- `CAdvDlg` mode combo adds only `tc_led_mode1`, `tc_led_mode2`, and `tc_led_mode7`
-  with item data `1`, `2`, `0`. `mode3..6` are not options in this control.
+## DPI Effect
 
-The `10` and `5` arguments passed to `0x00448230` for the DPI light/speed
-controls are used by that helper as skin asset names in `"%sskins\\%s"`, not
-as slider bounds. Speed units/range are therefore not yet recovered.
+Структура блока EEPROM 0x4C–0x51:
 
-## Main RGB — исправлены подписи двух регуляторов по проверке на мыши
+- 0x4C — режим: 0 = выключено, 1 = стабильный свет, 2 = дыхание;
+- 0x4E — яркость, кодируется таблицей по адресу 0x005DB560;
+- 0x50 — скорость, записывается как исходный байт;
+- байт после каждого значения — проверочное дополнение: (0x55 - value) & 0xFF.
 
-Пользователь проверил поведение физического устройства в режиме «Поток»:
-- прежний контрол «Скорость» (1–10) фактически менял уровень яркости;
-- прежний контрол «Яркость», который отключается в режиме «Стабильная», фактически
-  соответствует скорости анимации.
+Таблица кодов яркости для уровней 1–10:
 
-В UI регуляторы переименованы и разведены по назначению: «Яркость» теперь управляет
-тем контролом, который физически меняет световой уровень; «Скорость» — регулятором
-анимации и отключается в «Стабильная». Внутренние поля LightingSettingsDraft и
-EEPROM-кодирование намеренно не мигрировали: значения остаются привязаны к прежним
-индексам и байтам, меняется только пользовательское соответствие. Это сохраняет
-совместимость старых JSON-черновиков и считанных профилей.
+```text
+10 1E 3C 5A 80 96 B4 D2 E6 FF
+```
+
+В режиме «Выкл.» оригинальная программа записывает только пару 00 55 по адресам 0x4C–0x4D. Для активных режимов записываются все шесть байтов.
+
+В окне CAdvDlg комбобокс заполняется только тремя пунктами: стабильный свет, дыхание и выключено. Строки mode3–mode6 из ресурсов в этот список не попадают.
+
+Числа 10 и 5, передаваемые при создании контролов яркости и скорости, используются вспомогательной функцией как названия файлов оформления. Они не задают границы ползунков. Поэтому рабочий диапазон и единицы скорости всё ещё неизвестны.
+
+## Main RGB: исправление подписей
+
+Проверка настоящей мыши в режиме «Поток» показала:
+
+- регулятор со старой подписью «Скорость» (1–10) фактически меняет яркость;
+- регулятор со старой подписью «Яркость» (1–10) фактически меняет скорость анимации;
+- регулятор скорости анимации отключается в режиме «Стабильная».
+
+В Linux-приложении подписи приведены в соответствие с реальным поведением. Низкоуровневые поля, формат EEPROM и старые JSON-профили не менялись.
 
 ## Logo RGB
 
-MuseEmber's static correction is retained in the data model and write plan:
-EEPROM `+6` is light, `+8` is speed (raw 1–5). The original decoder is
-asymmetric for modes 4–5: it returns `+6` raw byte plus one instead of applying
-the brightness table. The writer nevertheless table-encodes an explicitly
-selected light index. Therefore mode 4–5 raw light bytes are not promoted to an
-editable 1–10 index when importing a device profile; they remain untouched.
+В блоке Logo RGB подтверждено:
 
-Logo RGB GUI controls remain hidden pending physical-device verification, as
-requested earlier. Profile import/export and protocol support remain present.
-Logo effect names 1–5 are still unknown.
+- байт +6 хранит яркость;
+- байт +8 хранит скорость; для активных режимов декодер проверяет значения 1–5;
+- байты после этих значений содержат проверочные дополнения.
 
-## KeyMatrix
+Таблица яркости берётся из области оригинальной программы по адресу 0x005DB590.
 
-MuseEmber's static slot conversion and extended-data locations remain in the
-source/report. Logical K-slot mapping does not prove physical shell-button
-positions. Combo/macro storage is not added to live-write allowlist without
-live transaction verification.
+В режимах 1–3 декодер ищет байт яркости в таблице и возвращает номер уровня. Для режимов 4–5 оригинальный декодер ведёт себя иначе: возвращает исходный байт + 1. При этом кодировщик всё равно использует таблицу яркости. Из-за этой асимметрии неизвестные значения яркости в режимах 4–5 нельзя автоматически превращать в обычные уровни 1–10 при импорте профиля.
 
-## UI integration
+Названия режимов Logo RGB 1–5 пока не установлены. Элементы управления Logo RGB в графическом интерфейсе остаются скрытыми до физической проверки. Поддержка чтения, профилей и протокола сохранена.
 
-- Fixed a Qt widget-lifetime bug in `LightingSettingsPage`: the hidden Logo RGB
-  card is now owned by the editor layout. Previously it was created but never
-  parented/inserted, so Qt destroyed its C++ widget while Python fields still
-  referenced its controls; startup then failed with `RuntimeError: Signal
-  source has been deleted` when connecting `logo_mode_combo` signals.
-- Navigation uses one seven-entry `_PAGE_METADATA` tuple for nav buttons,
-  page stack validation and page headers.
-- Restored responsive main-window sizing and DPI Effect scroll/compact action row.
-- Overview device state now says `Не проверено` before a HID read and changes
-  only after an explicit read attempt; no automatic polling is claimed.
-- DPI page separately reports last EEPROM read status and local editor source.
+## KeyMatrix и дополнительные данные кнопок
 
-## Validation
+Логическое преобразование записей профиля в слоты EEPROM разобрано статически. Однако номер слота нельзя автоматически считать физической позицией кнопки на корпусе мыши.
 
-- `pytest -q`: 820 passed, 11 skipped.
-- `python -m compileall -q src tests`: passed.
-- 11 skipped tests require PySide6, unavailable in the build environment.
-- No live HID reads or EEPROM writes were performed while implementing this UI
-  correction. The Main RGB brightness/speed distinction is based on the user's
-  reported test on the physical mouse in «Поток» mode.
+Дополнительные данные для сочетаний клавиш и макросов имеют отдельные области памяти:
+
+- сочетания клавиш: 0x100 + slot * 0x20;
+- макросы: 0x300 + slot * 0x180.
+
+Эти адреса известны по статическому анализу, но запись таких данных не должна включаться в разрешённый список операций без отдельной проверки обмена с реальным устройством.
+
+## Исправления интерфейса
+
+- Исправлена ошибка времени жизни Qt-виджета в LightingSettingsPage. Скрытая карточка Logo RGB теперь остаётся частью layout и не уничтожается Qt до подключения сигналов. Ранее виджет создавался отдельно, но не добавлялся в layout, из-за чего при запуске появлялась ошибка Signal source has been deleted.
+- Для навигации используется единый список из семи страниц. Он применяется для кнопок навигации, проверки страниц и заголовков.
+- Восстановлены адаптивные размеры главного окна и компактное размещение элементов на странице DPI Effect.
+- На главной странице состояние устройства отображается как «Не проверено» до попытки чтения HID. Автоматический опрос устройства не заявляется.
+- Страница DPI отдельно показывает состояние последнего чтения EEPROM и источник открытых локальных настроек.
+
+## Проверка контрольной сборки
+
+Для контрольной сборки были получены следующие результаты:
+
+- 820 тестов пройдено;
+- 11 тестов пропущено;
+- проверка синтаксиса командой python -m compileall -q src tests завершилась успешно.
+
+Пропущенные тесты требовали PySide6, которого не было в той среде сборки. На компьютере пользователя PySide6 установлен, поэтому Qt-тесты можно запускать там отдельно.
+
+Во время исправления подписей Main RGB новые команды чтения HID или записи EEPROM не выполнялись. Различие яркости и скорости основано на сообщённом пользователем эксперименте с физической мышью.
+
+## Что остаётся неизвестным
+
+- Названия режимов Logo RGB.
+- Рабочий диапазон и единицы скорости DPI Effect.
+- Физическое соответствие слотов KeyMatrix кнопкам корпуса.
+- Безопасный полный порядок записи и подтверждения макросов и сочетаний клавиш.

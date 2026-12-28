@@ -1,21 +1,31 @@
-# ARDOR GAMING Phantom PRO — Linux control utility
+# ARDOR GAMING Phantom PRO — управление из Linux
 
-Unofficial Linux control utility for the ARDOR GAMING Phantom PRO mouse, implemented in Python and PySide6.
+Неофициальная программа для настройки беспроводной мыши **ARDOR GAMING Phantom PRO** в Linux. Проект написан на Python. Графический интерфейс сделан на PySide6.
 
-> **Status:** reverse-engineering / experimental. Hardware writes should be treated cautiously. Keep a backup of device profiles and verify behavior on the actual mouse.
+Это не официальный драйвер производителя. Программа создаётся на основе анализа оригинального Windows-приложения и проверок на реальном устройстве.
 
-## Repository layout
+> **Состояние проекта:** экспериментальная разработка. Часть протокола уже изучена, но не все функции проверены на мыши. Перед изменением настроек сохраняйте резервную копию профиля. Не отправляйте устройству неизвестные команды и не записывайте непроверенные области памяти.
 
-- `app/phantom-control/` — application source, tests, and application documentation.
-- `reverse-engineering/disassembly/` — disassembly and static-analysis outputs for the OEM driver and installer.
-- `reverse-engineering/resources/` — extracted text/configuration resources used to identify OEM UI labels and defaults.
-- `reverse-engineering/REVERSE_ENGINEERING_REPORT.md` — consolidated findings and confidence notes.
-- `reverse-engineering/MUSEEMBER_REVIEW_NOTES.md` — review notes and additional findings.
-- `releases/` — reviewed Python wheel.
+## Что находится в репозитории
 
-The repository intentionally stores disassembly as text and analysis artifacts. It does not redistribute the original OEM executables or DLLs.
+- **app/phantom-control/** — программа, её тесты и документация.
+- **reverse-engineering/disassembly/** — текстовый дизассемблированный код Windows-программы, списки функций, строки и другие результаты статического анализа.
+- **reverse-engineering/resources/** — извлечённые XML-строки и конфигурация оригинального приложения.
+- **reverse-engineering/REVERSE_ENGINEERING_REPORT.md** — подробный отчёт о формате обмена данными с мышью.
+- **reverse-engineering/MUSEEMBER_REVIEW_NOTES.md** — дополнительные результаты проверки и исправлений.
+- **releases/** — собранный wheel-пакет Python.
 
-## Run on Arch Linux
+В репозитории хранятся текстовые результаты анализа. Оригинальные EXE- и DLL-файлы производителя сюда не включены.
+
+## Установка и запуск в Arch Linux
+
+Потребуется Python версии 3.13 или новее. Установите системные пакеты:
+
+```bash
+sudo pacman -S --needed python python-pip
+```
+
+Перейдите в каталог приложения, создайте виртуальное окружение и установите программу:
 
 ```bash
 cd app/phantom-control
@@ -25,20 +35,53 @@ python -m pip install -e '.[gui]'
 phantom-control
 ```
 
-## Tests
+После первой установки для повторного запуска достаточно выполнить:
 
 ```bash
 cd app/phantom-control
-python -m pip install -e '.[gui,test]'
+source .venv/bin/activate
+phantom-control
+```
+
+В терминале также доступна версия командной строки:
+
+```bash
+phantomctl --help
+```
+
+## Запуск тестов
+
+Установите зависимости для графического интерфейса и тестов:
+
+```bash
+cd app/phantom-control
+source .venv/bin/activate
+python -m pip install -e '.[dev,gui]'
 pytest -q
 ```
 
-If the project does not define a `test` extra, install `pytest` separately.
+Если тесты, связанные с Qt, пропускаются, проверьте, что PySide6 установлен именно в активное виртуальное окружение.
 
-## Reverse-engineering notes
+## Что уже изучено
 
-Findings distinguish confirmed facts from hypotheses. In particular, UI labels and EEPROM fields should not be inferred solely from names in the OEM resources; consult the disassembly reports and hardware observations.
+- Найден способ обнаружения мыши через HID и обмена данными с ней.
+- Восстановлены форматы основных команд чтения и записи EEPROM.
+- Изучены основные параметры DPI, Main RGB, Logo RGB, DPI Effect и назначение кнопок.
+- Для Main RGB исправлено соответствие полей «Яркость» и «Скорость» на основе проверки физической мыши.
+- Сохранены текстовая дизассемблировка оригинальной программы и справочные материалы.
 
-## License
+Не все выводы одинаково надёжны. В отчётах отдельно отмечены подтверждённые сведения, предположения и вопросы, для которых пока не хватает проверки на устройстве.
 
-No license has been assigned yet. Until a license is added, standard copyright applies to original project contributions. OEM-derived disassembly and extracted resources remain subject to their respective rights.
+## С чего начать изучение
+
+1. Откройте **app/phantom-control/README.md**, чтобы узнать о приложении и его текущих ограничениях.
+2. Посмотрите документы в **app/phantom-control/docs/** — там объяснены отдельные настройки.
+3. Для подробностей о протоколе и адресах памяти откройте **reverse-engineering/REVERSE_ENGINEERING_REPORT.md**.
+4. Дополнительные замечания и история исправлений собраны в **reverse-engineering/MUSEEMBER_REVIEW_NOTES.md**.
+
+## Важные предостережения
+
+- Не путайте обычный интерфейс мыши с интерфейсом HID, предназначенным для настройки.
+- Не отправляйте неизвестные команды и не записывайте области EEPROM, назначение которых ещё не установлено.
+- Неизвестные байты профиля нужно сохранять, а не заменять нулями.
+- Успешное прохождение тестов проверяет программную логику, но само по себе не доказывает правильную работу на физической мыши.

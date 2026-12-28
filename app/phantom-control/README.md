@@ -1,41 +1,69 @@
-# Phantom Control (Linux)
+# Phantom Control — приложение для Linux
 
-Linux port and reverse-engineering workspace for ARDOR GAMING Phantom PRO.
+Этот каталог содержит программу для настройки ARDOR GAMING Phantom PRO, исходный код, тесты и документацию.
 
-## Run on Arch Linux
+Программа состоит из двух частей:
+
+- **phantom-control** — графическое приложение на PySide6;
+- **phantomctl** — интерфейс командной строки для доступных операций.
+
+## Установка в Arch Linux
+
+Нужен Python 3.13 или новее.
 
 ```bash
 sudo pacman -S --needed python python-pip
-cd phantom-control-updated/phantom-control
+
+cd app/phantom-control
 python -m venv .venv
 source .venv/bin/activate
+
 python -m pip install -e '.[gui]'
 phantom-control
 ```
 
-CLI:
+Команда для запуска из терминала:
 
 ```bash
 phantomctl --help
 ```
 
-For tests:
+При повторном запуске активируйте уже созданное окружение:
+
+```bash
+cd app/phantom-control
+source .venv/bin/activate
+phantom-control
+```
+
+## Тесты
+
+Установите тестовые зависимости и PySide6:
 
 ```bash
 python -m pip install -e '.[dev,gui]'
 pytest -q
 ```
 
-## Current reverse-engineering status
+Проверить синтаксис исходников можно отдельно:
 
-- Main RGB: localized modes and writer path recovered. UI brightness/speed labels are corrected based on physical-device testing; see `docs/main-rgb-ui-semantics.md`.
-- Logo RGB: layout and mode/light/speed byte roles recovered; mode names remain
-  unknown. GUI controls are deliberately hidden pending physical-device
-  verification; profile/protocol support remains available.
-- DPI Effect: mode, light lookup table and raw speed field recovered. The
-  actual valid speed range/units remain unknown. See `docs/dpi-effect-semantics.md`.
-- KeyMatrix logical record-to-slot mapping is statically recovered; physical
-  button positions are not.
+```bash
+python -m compileall -q src tests
+```
 
-No live EEPROM writes were performed during this review. A passing test suite
-is not proof of correct behaviour on physical hardware.
+## Текущее состояние функций
+
+- **Main RGB.** Названия режимов и путь записи изучены. Соответствие регуляторов яркости и скорости исправлено по результатам проверки на физической мыши.
+- **Logo RGB.** Структура данных и назначение полей яркости и скорости изучены. Названия режимов пока неизвестны. Элементы управления Logo RGB скрыты до дополнительной проверки на устройстве; поддержка данных профиля и протокола сохранена.
+- **DPI Effect.** Известны три режима, таблица яркости и расположение байта скорости. Рабочий диапазон и единицы скорости пока не установлены.
+- **Кнопки (KeyMatrix).** Известно, как логические записи профиля связываются со слотами памяти. Соответствие слотов физическим кнопкам корпуса не установлено.
+
+Подробнее см. документы в каталоге **docs/** и общий отчёт в **../../reverse-engineering/REVERSE_ENGINEERING_REPORT.md**.
+
+## Важные ограничения
+
+Текущая реализация содержит защитные проверки перед записью данных. Не расширяйте список доступных операций только на основании того, что удалось разобрать структуру EEPROM.
+
+Успешные автоматические тесты не заменяют проверку на физической мыши. При неизвестном результате записи состояние устройства нужно считать неопределённым и выполнять отдельное чтение, а не повторять команду вслепую.
+
+Во время последней проверки контрольной версии было пройдено 820 тестов, 11 тестов были пропущены из-за отсутствия PySide6 в среде той сборки. Это исторический результат, а не гарантия состояния любой последующей версии.
