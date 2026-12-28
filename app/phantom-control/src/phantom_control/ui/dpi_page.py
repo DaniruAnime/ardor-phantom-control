@@ -35,7 +35,7 @@ from phantom_control.protocol.dpi_draft import (
 
 
 class DpiSettingsPage(QWidget):
-    """Editable DPI template/draft. It never reads or writes the mouse."""
+    """Editable DPI draft; live device operations are delegated through explicit signals."""
 
     draft_changed = Signal(object)
     apply_requested = Signal()
@@ -175,7 +175,7 @@ class DpiSettingsPage(QWidget):
         self.reset_button.setObjectName("SecondaryButton")
         self.apply_button = QPushButton("Применить DPI к мыши…")
         self.apply_button.setObjectName("PrimaryButton")
-        self.matugen_color_button = QPushButton("Применить цвет Matugen ко всем DPI-индикаторам…")
+        self.matugen_color_button = QPushButton("Цвет Matugen для DPI…")
         self.matugen_color_button.setObjectName("SecondaryButton")
         self.matugen_color_button.setEnabled(False)
         self.matugen_color_button.setToolTip(

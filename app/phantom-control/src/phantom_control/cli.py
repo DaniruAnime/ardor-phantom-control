@@ -1078,7 +1078,7 @@ def sync_matugen_palette(
     ack_timeout: float = 1.0,
     readback_timeout: float = 1.0,
 ) -> int:
-    """Resolve a Matugen palette colour and optionally apply it to Main RGB.
+    """Resolve a Matugen palette colour and optionally apply Main RGB and DPI indicator colours.
 
     Palette parsing is always offline. Device discovery is deliberately
     deferred until both ``--confirm-write`` and a valid palette colour exist.
@@ -1101,7 +1101,7 @@ def sync_matugen_palette(
 
     if not confirm_write:
         print(
-            "Для синхронизации Main RGB явно добавь --confirm-write. "
+            "Для синхронизации Main RGB и DPI-индикаторов явно добавь --confirm-write. "
             "Без этого флага HID не открывается и EEPROM не изменяется."
         )
         return 2
