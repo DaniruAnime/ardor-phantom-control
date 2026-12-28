@@ -1,0 +1,1270 @@
+e scr.color=false
+aaa
+echo === FUNCTION 0x004163c4 entry0 ===
+pdf @ 0x004163c4
+echo === FUNCTION 0x00401128 sub.kernel32.dll_GetStartupInfoA ===
+pdf @ 0x00401128
+echo === FUNCTION 0x004014e0 fcn.004014e0 ===
+pdf @ 0x004014e0
+echo === FUNCTION 0x00401580 fcn.00401580 ===
+pdf @ 0x00401580
+echo === FUNCTION 0x004011f4 sub.kernel32.dll_VirtualAlloc ===
+pdf @ 0x004011f4
+echo === FUNCTION 0x00401204 sub.kernel32.dll_Sleep ===
+pdf @ 0x00401204
+echo === FUNCTION 0x00401354 fcn.00401354 ===
+pdf @ 0x00401354
+echo === FUNCTION 0x00401664 fcn.00401664 ===
+pdf @ 0x00401664
+echo === FUNCTION 0x004011fc sub.kernel32.dll_VirtualFree ===
+pdf @ 0x004011fc
+echo === FUNCTION 0x00401180 sub.kernel32.dll_VirtualQuery ===
+pdf @ 0x00401180
+echo === FUNCTION 0x00401900 fcn.00401900 ===
+pdf @ 0x00401900
+echo === FUNCTION 0x00401494 fcn.00401494 ===
+pdf @ 0x00401494
+echo === FUNCTION 0x00401c84 fcn.00401c84 ===
+pdf @ 0x00401c84
+echo === FUNCTION 0x004014c4 fcn.004014c4 ===
+pdf @ 0x004014c4
+echo === FUNCTION 0x00401520 fcn.00401520 ===
+pdf @ 0x00401520
+echo === FUNCTION 0x004015ec fcn.004015ec ===
+pdf @ 0x004015ec
+echo === FUNCTION 0x00402fc4 fcn.00402fc4 ===
+pdf @ 0x00402fc4
+echo === FUNCTION 0x00402384 fcn.00402384 ===
+pdf @ 0x00402384
+echo === FUNCTION 0x004049e8 fcn.004049e8 ===
+pdf @ 0x004049e8
+echo === FUNCTION 0x004023d0 fcn.004023d0 ===
+pdf @ 0x004023d0
+echo === FUNCTION 0x0040244c fcn.0040244c ===
+pdf @ 0x0040244c
+echo === FUNCTION 0x004024f4 fcn.004024f4 ===
+pdf @ 0x004024f4
+echo === FUNCTION 0x0040222c fcn.0040222c ===
+pdf @ 0x0040222c
+echo === FUNCTION 0x004025a8 fcn.004025a8 ===
+pdf @ 0x004025a8
+echo === FUNCTION 0x004024cc fcn.004024cc ===
+pdf @ 0x004024cc
+echo === FUNCTION 0x00403258 fcn.00403258 ===
+pdf @ 0x00403258
+echo === FUNCTION 0x004021ec fcn.004021ec ===
+pdf @ 0x004021ec
+echo === FUNCTION 0x00402600 fcn.00402600 ===
+pdf @ 0x00402600
+echo === FUNCTION 0x004021c8 fcn.004021c8 ===
+pdf @ 0x004021c8
+echo === FUNCTION 0x00402268 fcn.00402268 ===
+pdf @ 0x00402268
+echo === FUNCTION 0x0040239c fcn.0040239c ===
+pdf @ 0x0040239c
+echo === FUNCTION 0x004010e0 sub.user32.dll_MessageBoxA ===
+pdf @ 0x004010e0
+echo === FUNCTION 0x00402ba4 fcn.00402ba4 ===
+pdf @ 0x00402ba4
+echo === FUNCTION 0x004010a0 sub.kernel32.dll_CloseHandle ===
+pdf @ 0x004010a0
+echo === FUNCTION 0x004027c0 fcn.004027c0 ===
+pdf @ 0x004027c0
+echo === FUNCTION 0x00402d10 fcn.00402d10 ===
+pdf @ 0x00402d10
+echo === FUNCTION 0x00406698 fcn.00406698 ===
+pdf @ 0x00406698
+echo === FUNCTION 0x00406654 fcn.00406654 ===
+pdf @ 0x00406654
+echo === FUNCTION 0x00406630 sub.kernel32.dll_TlsGetValue ===
+pdf @ 0x00406630
+echo === FUNCTION 0x0040476c fcn.0040476c ===
+pdf @ 0x0040476c
+echo === FUNCTION 0x0040466c fcn.0040466c ===
+pdf @ 0x0040466c
+echo === FUNCTION 0x00402f10 fcn.00402f10 ===
+pdf @ 0x00402f10
+echo === FUNCTION 0x004011b0 sub.kernel32.dll_QueryPerformanceCounter ===
+pdf @ 0x004011b0
+echo === FUNCTION 0x004011b8 sub.kernel32.dll_GetTickCount ===
+pdf @ 0x004011b8
+echo === FUNCTION 0x00402f94 fcn.00402f94 ===
+pdf @ 0x00402f94
+echo === FUNCTION 0x0040313c fcn.0040313c ===
+pdf @ 0x0040313c
+echo === FUNCTION 0x004036c4 sub.user32.dll_GetKeyboardType ===
+pdf @ 0x004036c4
+echo === FUNCTION 0x00401168 sub.advapi32.dll_RegOpenKeyExW ===
+pdf @ 0x00401168
+echo === FUNCTION 0x00401170 sub.advapi32.dll_RegQueryValueExW ===
+pdf @ 0x00401170
+echo === FUNCTION 0x00401160 sub.advapi32.dll_RegCloseKey ===
+pdf @ 0x00401160
+echo === FUNCTION 0x004064e0 fcn.004064e0 ===
+pdf @ 0x004064e0
+echo === FUNCTION 0x0040644c fcn.0040644c ===
+pdf @ 0x0040644c
+echo === FUNCTION 0x00403844 fcn.00403844 ===
+pdf @ 0x00403844
+echo === FUNCTION 0x00402e0c fcn.00402e0c ===
+pdf @ 0x00402e0c
+echo === FUNCTION 0x00403888 fcn.00403888 ===
+pdf @ 0x00403888
+echo === FUNCTION 0x004038e0 fcn.004038e0 ===
+pdf @ 0x004038e0
+echo === FUNCTION 0x00402e28 fcn.00402e28 ===
+pdf @ 0x00402e28
+echo === FUNCTION 0x00403ad4 fcn.00403ad4 ===
+pdf @ 0x00403ad4
+echo === FUNCTION 0x00403b2c fcn.00403b2c ===
+pdf @ 0x00403b2c
+echo === FUNCTION 0x00403b7c fcn.00403b7c ===
+pdf @ 0x00403b7c
+echo === FUNCTION 0x00403b24 fcn.00403b24 ===
+pdf @ 0x00403b24
+echo === FUNCTION 0x00405608 fcn.00405608 ===
+pdf @ 0x00405608
+echo === FUNCTION 0x00403b8c fcn.00403b8c ===
+pdf @ 0x00403b8c
+echo === FUNCTION 0x00403bd0 fcn.00403bd0 ===
+pdf @ 0x00403bd0
+echo === FUNCTION 0x00403ba4 fcn.00403ba4 ===
+pdf @ 0x00403ba4
+echo === FUNCTION 0x004039d8 fcn.004039d8 ===
+pdf @ 0x004039d8
+echo === FUNCTION 0x00403908 fcn.00403908 ===
+pdf @ 0x00403908
+echo === FUNCTION 0x0040639c fcn.0040639c ===
+pdf @ 0x0040639c
+echo === FUNCTION 0x00406384 fcn.00406384 ===
+pdf @ 0x00406384
+echo === FUNCTION 0x00403a70 fcn.00403a70 ===
+pdf @ 0x00403a70
+echo === FUNCTION 0x004037fc fcn.004037fc ===
+pdf @ 0x004037fc
+echo === FUNCTION 0x00403a40 fcn.00403a40 ===
+pdf @ 0x00403a40
+echo === FUNCTION 0x004040e8 fcn.004040e8 ===
+pdf @ 0x004040e8
+echo === FUNCTION 0x0040387c fcn.0040387c ===
+pdf @ 0x0040387c
+echo === FUNCTION 0x00403be0 fcn.00403be0 ===
+pdf @ 0x00403be0
+echo === FUNCTION 0x0040413c fcn.0040413c ===
+pdf @ 0x0040413c
+echo === FUNCTION 0x00403c60 fcn.00403c60 ===
+pdf @ 0x00403c60
+echo === FUNCTION 0x004037e8 fcn.004037e8 ===
+pdf @ 0x004037e8
+echo === FUNCTION 0x00403bfc fcn.00403bfc ===
+pdf @ 0x00403bfc
+echo === FUNCTION 0x004010c0 sub.kernel32.dll_UnhandledExceptionFilter ===
+pdf @ 0x004010c0
+echo === FUNCTION 0x00403c4c fcn.00403c4c ===
+pdf @ 0x00403c4c
+echo === FUNCTION 0x004031e8 fcn.004031e8 ===
+pdf @ 0x004031e8
+echo === FUNCTION 0x00403c38 fcn.00403c38 ===
+pdf @ 0x00403c38
+echo === FUNCTION 0x00403c80 fcn.00403c80 ===
+pdf @ 0x00403c80
+echo === FUNCTION 0x00404778 fcn.00404778 ===
+pdf @ 0x00404778
+echo === FUNCTION 0x00402f04 fcn.00402f04 ===
+pdf @ 0x00402f04
+echo === FUNCTION 0x00403ca8 fcn.00403ca8 ===
+pdf @ 0x00403ca8
+echo === FUNCTION 0x00403cc4 fcn.00403cc4 ===
+pdf @ 0x00403cc4
+echo === FUNCTION 0x004042f4 fcn.004042f4 ===
+pdf @ 0x004042f4
+echo === FUNCTION 0x004042ac fcn.004042ac ===
+pdf @ 0x004042ac
+echo === FUNCTION 0x00404358 fcn.00404358 ===
+pdf @ 0x00404358
+echo === FUNCTION 0x004064f4 fcn.004064f4 ===
+pdf @ 0x004064f4
+echo === FUNCTION 0x00404920 fcn.00404920 ===
+pdf @ 0x00404920
+echo === FUNCTION 0x00404ff0 fcn.00404ff0 ===
+pdf @ 0x00404ff0
+echo === FUNCTION 0x00404834 fcn.00404834 ===
+pdf @ 0x00404834
+echo === FUNCTION 0x00402f68 fcn.00402f68 ===
+pdf @ 0x00402f68
+echo === FUNCTION 0x00404de4 fcn.00404de4 ===
+pdf @ 0x00404de4
+echo === FUNCTION 0x00404bc4 fcn.00404bc4 ===
+pdf @ 0x00404bc4
+echo === FUNCTION 0x00405028 fcn.00405028 ===
+pdf @ 0x00405028
+echo === FUNCTION 0x00404400 fcn.00404400 ===
+pdf @ 0x00404400
+echo === FUNCTION 0x00404454 fcn.00404454 ===
+pdf @ 0x00404454
+echo === FUNCTION 0x004044a4 fcn.004044a4 ===
+pdf @ 0x004044a4
+echo === FUNCTION 0x004010a8 sub.kernel32.dll_GetStdHandle ===
+pdf @ 0x004010a8
+echo === FUNCTION 0x004010c8 sub.kernel32.dll_WriteFile ===
+pdf @ 0x004010c8
+echo === FUNCTION 0x00404540 fcn.00404540 ===
+pdf @ 0x00404540
+echo === FUNCTION 0x004045dc fcn.004045dc ===
+pdf @ 0x004045dc
+echo === FUNCTION 0x00402ed0 fcn.00402ed0 ===
+pdf @ 0x00402ed0
+echo === FUNCTION 0x00406314 fcn.00406314 ===
+pdf @ 0x00406314
+echo === FUNCTION 0x004010f8 sub.kernel32.dll_FreeLibrary ===
+pdf @ 0x004010f8
+echo === FUNCTION 0x004042cc fcn.004042cc ===
+pdf @ 0x004042cc
+echo === FUNCTION 0x004045ac fcn.004045ac ===
+pdf @ 0x004045ac
+echo === FUNCTION 0x004010d8 sub.kernel32.dll_ExitProcess ===
+pdf @ 0x004010d8
+echo === FUNCTION 0x00401178 sub.kernel32.dll_WideCharToMultiByte ===
+pdf @ 0x00401178
+echo === FUNCTION 0x00401158 sub.kernel32.dll_MultiByteToWideChar ===
+pdf @ 0x00401158
+echo === FUNCTION 0x00404e8c fcn.00404e8c ===
+pdf @ 0x00404e8c
+echo === FUNCTION 0x00404fc8 fcn.00404fc8 ===
+pdf @ 0x00404fc8
+echo === FUNCTION 0x00405578 fcn.00405578 ===
+pdf @ 0x00405578
+echo === FUNCTION 0x004037f4 fcn.004037f4 ===
+pdf @ 0x004037f4
+echo === FUNCTION 0x004048e0 fcn.004048e0 ===
+pdf @ 0x004048e0
+echo === FUNCTION 0x00404784 fcn.00404784 ===
+pdf @ 0x00404784
+echo === FUNCTION 0x00404880 fcn.00404880 ===
+pdf @ 0x00404880
+echo === FUNCTION 0x00404a98 fcn.00404a98 ===
+pdf @ 0x00404a98
+echo === FUNCTION 0x004048c8 fcn.004048c8 ===
+pdf @ 0x004048c8
+echo === FUNCTION 0x00402e40 fcn.00402e40 ===
+pdf @ 0x00402e40
+echo === FUNCTION 0x00401188 sub.oleaut32.dll_SysAllocStringLen ===
+pdf @ 0x00401188
+echo === FUNCTION 0x00401198 sub.oleaut32.dll_SysFreeString ===
+pdf @ 0x00401198
+echo === FUNCTION 0x00401190 sub.oleaut32.dll_SysReAllocStringLen ===
+pdf @ 0x00401190
+echo === FUNCTION 0x00404b60 fcn.00404b60 ===
+pdf @ 0x00404b60
+echo === FUNCTION 0x004048ac fcn.004048ac ===
+pdf @ 0x004048ac
+echo === FUNCTION 0x00404c70 fcn.00404c70 ===
+pdf @ 0x00404c70
+echo === FUNCTION 0x00404d88 fcn.00404d88 ===
+pdf @ 0x00404d88
+echo === FUNCTION 0x00404d2c fcn.00404d2c ===
+pdf @ 0x00404d2c
+echo === FUNCTION 0x00404b38 fcn.00404b38 ===
+pdf @ 0x00404b38
+echo === FUNCTION 0x00404b50 fcn.00404b50 ===
+pdf @ 0x00404b50
+echo === FUNCTION 0x00404f30 fcn.00404f30 ===
+pdf @ 0x00404f30
+echo === FUNCTION 0x0040505c fcn.0040505c ===
+pdf @ 0x0040505c
+echo === FUNCTION 0x00404df4 fcn.00404df4 ===
+pdf @ 0x00404df4
+echo === FUNCTION 0x004048d8 fcn.004048d8 ===
+pdf @ 0x004048d8
+echo === FUNCTION 0x00404ddc fcn.00404ddc ===
+pdf @ 0x00404ddc
+echo === FUNCTION 0x00404f20 fcn.00404f20 ===
+pdf @ 0x00404f20
+echo === FUNCTION 0x00405658 fcn.00405658 ===
+pdf @ 0x00405658
+echo === FUNCTION 0x004047a8 fcn.004047a8 ===
+pdf @ 0x004047a8
+echo === FUNCTION 0x00404b78 fcn.00404b78 ===
+pdf @ 0x00404b78
+echo === FUNCTION 0x00404dec fcn.00404dec ===
+pdf @ 0x00404dec
+echo === FUNCTION 0x00405640 fcn.00405640 ===
+pdf @ 0x00405640
+echo === FUNCTION 0x00405bf4 fcn.00405bf4 ===
+pdf @ 0x00405bf4
+echo === FUNCTION 0x004047d8 fcn.004047d8 ===
+pdf @ 0x004047d8
+echo === FUNCTION 0x00404b9c fcn.00404b9c ===
+pdf @ 0x00404b9c
+echo === FUNCTION 0x00405774 fcn.00405774 ===
+pdf @ 0x00405774
+echo === FUNCTION 0x004058cc fcn.004058cc ===
+pdf @ 0x004058cc
+echo === FUNCTION 0x0040578c fcn.0040578c ===
+pdf @ 0x0040578c
+echo === FUNCTION 0x00405c30 fcn.00405c30 ===
+pdf @ 0x00405c30
+echo === FUNCTION 0x00405768 fcn.00405768 ===
+pdf @ 0x00405768
+echo === FUNCTION 0x00405a20 fcn.00405a20 ===
+pdf @ 0x00405a20
+echo === FUNCTION 0x00405a48 fcn.00405a48 ===
+pdf @ 0x00405a48
+echo === FUNCTION 0x00405a40 fcn.00405a40 ===
+pdf @ 0x00405a40
+echo === FUNCTION 0x00405a30 fcn.00405a30 ===
+pdf @ 0x00405a30
+echo === FUNCTION 0x00405a50 fcn.00405a50 ===
+pdf @ 0x00405a50
+echo === FUNCTION 0x00401110 sub.kernel32.dll_GetModuleFileNameW ===
+pdf @ 0x00401110
+echo === FUNCTION 0x00405ef8 fcn.00405ef8 ===
+pdf @ 0x00405ef8
+echo === FUNCTION 0x00405c58 fcn.00405c58 ===
+pdf @ 0x00405c58
+echo === FUNCTION 0x004010d0 sub.user32.dll_CharNextW ===
+pdf @ 0x004010d0
+echo === FUNCTION 0x00401118 sub.kernel32.dll_GetModuleHandleW ===
+pdf @ 0x00401118
+echo === FUNCTION 0x00401120 sub.kernel32.dll_GetProcAddress ===
+pdf @ 0x00401120
+echo === FUNCTION 0x00401148 sub.kernel32.dll_lstrcpynW ===
+pdf @ 0x00401148
+echo === FUNCTION 0x00405cd8 fcn.00405cd8 ===
+pdf @ 0x00405cd8
+echo === FUNCTION 0x004010f0 sub.kernel32.dll_FindFirstFileW ===
+pdf @ 0x004010f0
+echo === FUNCTION 0x004010e8 sub.kernel32.dll_FindClose ===
+pdf @ 0x004010e8
+echo === FUNCTION 0x00401150 sub.kernel32.dll_lstrlenW ===
+pdf @ 0x00401150
+echo === FUNCTION 0x00405cfc fcn.00405cfc ===
+pdf @ 0x00405cfc
+echo === FUNCTION 0x00401130 sub.kernel32.dll_GetThreadLocale ===
+pdf @ 0x00401130
+echo === FUNCTION 0x00401108 sub.kernel32.dll_GetLocaleInfoW ===
+pdf @ 0x00401108
+echo === FUNCTION 0x00401138 sub.kernel32.dll_LoadLibraryExW ===
+pdf @ 0x00401138
+echo === FUNCTION 0x004062a8 fcn.004062a8 ===
+pdf @ 0x004062a8
+echo === FUNCTION 0x00404e80 fcn.00404e80 ===
+pdf @ 0x00404e80
+echo === FUNCTION 0x004063c8 fcn.004063c8 ===
+pdf @ 0x004063c8
+echo === FUNCTION 0x00404e48 fcn.00404e48 ===
+pdf @ 0x00404e48
+echo === FUNCTION 0x00405ca0 fcn.00405ca0 ===
+pdf @ 0x00405ca0
+echo === FUNCTION 0x00401140 sub.user32.dll_LoadStringW ===
+pdf @ 0x00401140
+echo === FUNCTION 0x00404f70 fcn.00404f70 ===
+pdf @ 0x00404f70
+echo === FUNCTION 0x004011c0 sub.kernel32.dll_GetSystemInfo ===
+pdf @ 0x004011c0
+echo === FUNCTION 0x004011a8 sub.kernel32.dll_GetVersion ===
+pdf @ 0x004011a8
+echo === FUNCTION 0x00403190 fcn.00403190 ===
+pdf @ 0x00403190
+echo === FUNCTION 0x00402da0 fcn.00402da0 ===
+pdf @ 0x00402da0
+echo === FUNCTION 0x00406628 sub.kernel32.dll_LocalAlloc ===
+pdf @ 0x00406628
+echo === FUNCTION 0x0040664c fcn.0040664c ===
+pdf @ 0x0040664c
+echo === FUNCTION 0x00406640 fcn.00406640 ===
+pdf @ 0x00406640
+echo === FUNCTION 0x00406638 sub.kernel32.dll_TlsSetValue ===
+pdf @ 0x00406638
+echo === FUNCTION 0x00406304 fcn.00406304 ===
+pdf @ 0x00406304
+echo === FUNCTION 0x00406620 sub.kernel32.dll_GetModuleHandleW_1 ===
+pdf @ 0x00406620
+echo === FUNCTION 0x004066d8 fcn.004066d8 ===
+pdf @ 0x004066d8
+echo === FUNCTION 0x004043c0 fcn.004043c0 ===
+pdf @ 0x004043c0
+echo === FUNCTION 0x004067b8 sub.kernel32.dll_InterlockedCompareExchange ===
+pdf @ 0x004067b8
+echo === FUNCTION 0x00406858 sub.kernel32.dll_GetProcAddress_1 ===
+pdf @ 0x00406858
+echo === FUNCTION 0x00404990 fcn.00404990 ===
+pdf @ 0x00404990
+echo === FUNCTION 0x00404a20 fcn.00404a20 ===
+pdf @ 0x00404a20
+echo === FUNCTION 0x00403118 fcn.00403118 ===
+pdf @ 0x00403118
+echo === FUNCTION 0x00406a1c sub.user32.dll_CreateWindowExW ===
+pdf @ 0x00406a1c
+echo === FUNCTION 0x00403108 fcn.00403108 ===
+pdf @ 0x00403108
+echo === FUNCTION 0x004067b0 sub.kernel32.dll_FreeLibrary_1 ===
+pdf @ 0x004067b0
+echo === FUNCTION 0x0040c184 fcn.0040c184 ===
+pdf @ 0x0040c184
+echo === FUNCTION 0x00408b44 fcn.00408b44 ===
+pdf @ 0x00408b44
+echo === FUNCTION 0x00408b58 fcn.00408b58 ===
+pdf @ 0x00408b58
+echo === FUNCTION 0x00404078 fcn.00404078 ===
+pdf @ 0x00404078
+echo === FUNCTION 0x00407c6c fcn.00407c6c ===
+pdf @ 0x00407c6c
+echo === FUNCTION 0x00407d34 fcn.00407d34 ===
+pdf @ 0x00407d34
+echo === FUNCTION 0x00406758 sub.kernel32.dll_CompareStringW ===
+pdf @ 0x00406758
+echo === FUNCTION 0x004048f0 fcn.004048f0 ===
+pdf @ 0x004048f0
+echo === FUNCTION 0x00405320 fcn.00405320 ===
+pdf @ 0x00405320
+echo === FUNCTION 0x0040809a fcn.0040809a ===
+pdf @ 0x0040809a
+echo === FUNCTION 0x004080ec fcn.004080ec ===
+pdf @ 0x004080ec
+echo === FUNCTION 0x00408084 fcn.00408084 ===
+pdf @ 0x00408084
+echo === FUNCTION 0x004081c4 fcn.004081c4 ===
+pdf @ 0x004081c4
+echo === FUNCTION 0x004082a4 fcn.004082a4 ===
+pdf @ 0x004082a4
+echo === FUNCTION 0x00408270 fcn.00408270 ===
+pdf @ 0x00408270
+echo === FUNCTION 0x004032f4 fcn.004032f4 ===
+pdf @ 0x004032f4
+echo === FUNCTION 0x00405be8 fcn.00405be8 ===
+pdf @ 0x00405be8
+echo === FUNCTION 0x00409944 fcn.00409944 ===
+pdf @ 0x00409944
+echo === FUNCTION 0x00409880 fcn.00409880 ===
+pdf @ 0x00409880
+echo === FUNCTION 0x0040976c fcn.0040976c ===
+pdf @ 0x0040976c
+echo === FUNCTION 0x004083c4 fcn.004083c4 ===
+pdf @ 0x004083c4
+echo === FUNCTION 0x00405a28 fcn.00405a28 ===
+pdf @ 0x00405a28
+echo === FUNCTION 0x00408464 fcn.00408464 ===
+pdf @ 0x00408464
+echo === FUNCTION 0x00408988 fcn.00408988 ===
+pdf @ 0x00408988
+echo === FUNCTION 0x00408668 fcn.00408668 ===
+pdf @ 0x00408668
+echo === FUNCTION 0x00406800 sub.kernel32.dll_GetDiskFreeSpaceW ===
+pdf @ 0x00406800
+echo === FUNCTION 0x004059fc fcn.004059fc ===
+pdf @ 0x004059fc
+echo === FUNCTION 0x00408828 fcn.00408828 ===
+pdf @ 0x00408828
+echo === FUNCTION 0x00408848 fcn.00408848 ===
+pdf @ 0x00408848
+echo === FUNCTION 0x004088d0 fcn.004088d0 ===
+pdf @ 0x004088d0
+echo === FUNCTION 0x00408864 fcn.00408864 ===
+pdf @ 0x00408864
+echo === FUNCTION 0x00407c48 fcn.00407c48 ===
+pdf @ 0x00407c48
+echo === FUNCTION 0x00408d94 fcn.00408d94 ===
+pdf @ 0x00408d94
+echo === FUNCTION 0x00408ae4 fcn.00408ae4 ===
+pdf @ 0x00408ae4
+echo === FUNCTION 0x00405014 fcn.00405014 ===
+pdf @ 0x00405014
+echo === FUNCTION 0x00408a9c fcn.00408a9c ===
+pdf @ 0x00408a9c
+echo === FUNCTION 0x00408e82 fcn.00408e82 ===
+pdf @ 0x00408e82
+echo === FUNCTION 0x00408ed1 fcn.00408ed1 ===
+pdf @ 0x00408ed1
+echo === FUNCTION 0x00409158 fcn.00409158 ===
+pdf @ 0x00409158
+echo === FUNCTION 0x00408cf0 fcn.00408cf0 ===
+pdf @ 0x00408cf0
+echo === FUNCTION 0x0040926c fcn.0040926c ===
+pdf @ 0x0040926c
+echo === FUNCTION 0x00404c60 fcn.00404c60 ===
+pdf @ 0x00404c60
+echo === FUNCTION 0x00408d70 fcn.00408d70 ===
+pdf @ 0x00408d70
+echo === FUNCTION 0x00408874 fcn.00408874 ===
+pdf @ 0x00408874
+echo === FUNCTION 0x00409540 fcn.00409540 ===
+pdf @ 0x00409540
+echo === FUNCTION 0x0040936b fcn.0040936b ===
+pdf @ 0x0040936b
+echo === FUNCTION 0x00409362 fcn.00409362 ===
+pdf @ 0x00409362
+echo === FUNCTION 0x00409178 fcn.00409178 ===
+pdf @ 0x00409178
+echo === FUNCTION 0x004094c6 fcn.004094c6 ===
+pdf @ 0x004094c6
+echo === FUNCTION 0x0040940d fcn.0040940d ===
+pdf @ 0x0040940d
+echo === FUNCTION 0x0040968f fcn.0040968f ===
+pdf @ 0x0040968f
+echo === FUNCTION 0x0040956d fcn.0040956d ===
+pdf @ 0x0040956d
+echo === FUNCTION 0x004033d8 fcn.004033d8 ===
+pdf @ 0x004033d8
+echo === FUNCTION 0x00409823 fcn.00409823 ===
+pdf @ 0x00409823
+echo === FUNCTION 0x0040982e fcn.0040982e ===
+pdf @ 0x0040982e
+echo === FUNCTION 0x0040984a fcn.0040984a ===
+pdf @ 0x0040984a
+echo === FUNCTION 0x004091bc fcn.004091bc ===
+pdf @ 0x004091bc
+echo === FUNCTION 0x00409a5c fcn.00409a5c ===
+pdf @ 0x00409a5c
+echo === FUNCTION 0x00407c2c fcn.00407c2c ===
+pdf @ 0x00407c2c
+echo === FUNCTION 0x00409b6c fcn.00409b6c ===
+pdf @ 0x00409b6c
+echo === FUNCTION 0x00409c74 fcn.00409c74 ===
+pdf @ 0x00409c74
+echo === FUNCTION 0x00406838 sub.kernel32.dll_GetLocalTime ===
+pdf @ 0x00406838
+echo === FUNCTION 0x00409e1c fcn.00409e1c ===
+pdf @ 0x00409e1c
+echo === FUNCTION 0x00409dc0 fcn.00409dc0 ===
+pdf @ 0x00409dc0
+echo === FUNCTION 0x00409b10 fcn.00409b10 ===
+pdf @ 0x00409b10
+echo === FUNCTION 0x004068e4 sub.kernel32.dll_GetThreadLocale_1 ===
+pdf @ 0x004068e4
+echo === FUNCTION 0x004067f8 sub.kernel32.dll_GetDateFormatW ===
+pdf @ 0x004067f8
+echo === FUNCTION 0x00404fac fcn.00404fac ===
+pdf @ 0x00404fac
+echo === FUNCTION 0x0040d0dc fcn.0040d0dc ===
+pdf @ 0x0040d0dc
+echo === FUNCTION 0x0040cfcc fcn.0040cfcc ===
+pdf @ 0x0040cfcc
+echo === FUNCTION 0x0040ccd4 fcn.0040ccd4 ===
+pdf @ 0x0040ccd4
+echo === FUNCTION 0x0040cc30 fcn.0040cc30 ===
+pdf @ 0x0040cc30
+echo === FUNCTION 0x0040cfc4 fcn.0040cfc4 ===
+pdf @ 0x0040cfc4
+echo === FUNCTION 0x0040cee4 fcn.0040cee4 ===
+pdf @ 0x0040cee4
+echo === FUNCTION 0x0040d114 fcn.0040d114 ===
+pdf @ 0x0040d114
+echo === FUNCTION 0x00409f20 fcn.00409f20 ===
+pdf @ 0x00409f20
+echo === FUNCTION 0x00409f54 fcn.00409f54 ===
+pdf @ 0x00409f54
+echo === FUNCTION 0x00409ed4 fcn.00409ed4 ===
+pdf @ 0x00409ed4
+echo === FUNCTION 0x00409fcc fcn.00409fcc ===
+pdf @ 0x00409fcc
+echo === FUNCTION 0x00409e60 fcn.00409e60 ===
+pdf @ 0x00409e60
+echo === FUNCTION 0x0040a158 fcn.0040a158 ===
+pdf @ 0x0040a158
+echo === FUNCTION 0x00409de0 fcn.00409de0 ===
+pdf @ 0x00409de0
+echo === FUNCTION 0x0040a284 fcn.0040a284 ===
+pdf @ 0x0040a284
+echo === FUNCTION 0x00409f8c fcn.00409f8c ===
+pdf @ 0x00409f8c
+echo === FUNCTION 0x0040891c fcn.0040891c ===
+pdf @ 0x0040891c
+echo === FUNCTION 0x00405050 fcn.00405050 ===
+pdf @ 0x00405050
+echo === FUNCTION 0x0040aad4 fcn.0040aad4 ===
+pdf @ 0x0040aad4
+echo === FUNCTION 0x0040d1d8 fcn.0040d1d8 ===
+pdf @ 0x0040d1d8
+echo === FUNCTION 0x0040d354 fcn.0040d354 ===
+pdf @ 0x0040d354
+echo === FUNCTION 0x004089d0 fcn.004089d0 ===
+pdf @ 0x004089d0
+echo === FUNCTION 0x00409e08 fcn.00409e08 ===
+pdf @ 0x00409e08
+echo === FUNCTION 0x0040ae10 fcn.0040ae10 ===
+pdf @ 0x0040ae10
+echo === FUNCTION 0x0040aea8 fcn.0040aea8 ===
+pdf @ 0x0040aea8
+echo === FUNCTION 0x00407fc4 fcn.00407fc4 ===
+pdf @ 0x00407fc4
+echo === FUNCTION 0x0040af6c fcn.0040af6c ===
+pdf @ 0x0040af6c
+echo === FUNCTION 0x0040d274 fcn.0040d274 ===
+pdf @ 0x0040d274
+echo === FUNCTION 0x0040ab40 fcn.0040ab40 ===
+pdf @ 0x0040ab40
+echo === FUNCTION 0x0040ad64 fcn.0040ad64 ===
+pdf @ 0x0040ad64
+echo === FUNCTION 0x0040afc0 fcn.0040afc0 ===
+pdf @ 0x0040afc0
+echo === FUNCTION 0x004055bc fcn.004055bc ===
+pdf @ 0x004055bc
+echo === FUNCTION 0x00407ef8 fcn.00407ef8 ===
+pdf @ 0x00407ef8
+echo === FUNCTION 0x00409ba8 fcn.00409ba8 ===
+pdf @ 0x00409ba8
+echo === FUNCTION 0x0040ac08 fcn.0040ac08 ===
+pdf @ 0x0040ac08
+echo === FUNCTION 0x00409aa0 fcn.00409aa0 ===
+pdf @ 0x00409aa0
+echo === FUNCTION 0x0040b3d4 fcn.0040b3d4 ===
+pdf @ 0x0040b3d4
+echo === FUNCTION 0x0040b01c fcn.0040b01c ===
+pdf @ 0x0040b01c
+echo === FUNCTION 0x0040b5dc fcn.0040b5dc ===
+pdf @ 0x0040b5dc
+echo === FUNCTION 0x004067a8 sub.kernel32.dll_FormatMessageW ===
+pdf @ 0x004067a8
+echo === FUNCTION 0x00406840 sub.kernel32.dll_GetLocaleInfoW_1 ===
+pdf @ 0x00406840
+echo === FUNCTION 0x0040b7a4 fcn.0040b7a4 ===
+pdf @ 0x0040b7a4
+echo === FUNCTION 0x0040b81c fcn.0040b81c ===
+pdf @ 0x0040b81c
+echo === FUNCTION 0x0040838c fcn.0040838c ===
+pdf @ 0x0040838c
+echo === FUNCTION 0x00406798 sub.kernel32.dll_EnumCalendarInfoA ===
+pdf @ 0x00406798
+echo === FUNCTION 0x00404f60 fcn.00404f60 ===
+pdf @ 0x00404f60
+echo === FUNCTION 0x004050f4 fcn.004050f4 ===
+pdf @ 0x004050f4
+echo === FUNCTION 0x0040d144 fcn.0040d144 ===
+pdf @ 0x0040d144
+echo === FUNCTION 0x0040699c sub.kernel32.dll_VirtualQuery_1 ===
+pdf @ 0x0040699c
+echo === FUNCTION 0x00406848 sub.kernel32.dll_GetModuleFileNameW_1 ===
+pdf @ 0x00406848
+echo === FUNCTION 0x0040bda4 fcn.0040bda4 ===
+pdf @ 0x0040bda4
+echo === FUNCTION 0x0040d35c fcn.0040d35c ===
+pdf @ 0x0040d35c
+echo === FUNCTION 0x004089a0 fcn.004089a0 ===
+pdf @ 0x004089a0
+echo === FUNCTION 0x00408894 fcn.00408894 ===
+pdf @ 0x00408894
+echo === FUNCTION 0x00403a1c fcn.00403a1c ===
+pdf @ 0x00403a1c
+echo === FUNCTION 0x004069ec sub.user32.dll_LoadStringW_1 ===
+pdf @ 0x004069ec
+echo === FUNCTION 0x00408b00 fcn.00408b00 ===
+pdf @ 0x00408b00
+echo === FUNCTION 0x0040bdb0 fcn.0040bdb0 ===
+pdf @ 0x0040bdb0
+echo === FUNCTION 0x00403184 fcn.00403184 ===
+pdf @ 0x00403184
+echo === FUNCTION 0x00402f74 fcn.00402f74 ===
+pdf @ 0x00402f74
+echo === FUNCTION 0x004069bc sub.user32.dll_CharToOemW ===
+pdf @ 0x004069bc
+echo === FUNCTION 0x004087f8 fcn.004087f8 ===
+pdf @ 0x004087f8
+echo === FUNCTION 0x004068d4 sub.kernel32.dll_GetStdHandle_1 ===
+pdf @ 0x004068d4
+echo === FUNCTION 0x004069ac sub.kernel32.dll_WriteFile_1 ===
+pdf @ 0x004069ac
+echo === FUNCTION 0x004069f4 sub.user32.dll_MessageBoxW ===
+pdf @ 0x004069f4
+echo === FUNCTION 0x0040c05c fcn.0040c05c ===
+pdf @ 0x0040c05c
+echo === FUNCTION 0x0040c148 fcn.0040c148 ===
+pdf @ 0x0040c148
+echo === FUNCTION 0x0040db44 fcn.0040db44 ===
+pdf @ 0x0040db44
+echo === FUNCTION 0x0040386c fcn.0040386c ===
+pdf @ 0x0040386c
+echo === FUNCTION 0x0040c294 fcn.0040c294 ===
+pdf @ 0x0040c294
+echo === FUNCTION 0x00402e90 fcn.00402e90 ===
+pdf @ 0x00402e90
+echo === FUNCTION 0x0040c2bc fcn.0040c2bc ===
+pdf @ 0x0040c2bc
+echo === FUNCTION 0x00405244 fcn.00405244 ===
+pdf @ 0x00405244
+echo === FUNCTION 0x00402fa4 fcn.00402fa4 ===
+pdf @ 0x00402fa4
+echo === FUNCTION 0x0040c08c fcn.0040c08c ===
+pdf @ 0x0040c08c
+echo === FUNCTION 0x0040c34c fcn.0040c34c ===
+pdf @ 0x0040c34c
+echo === FUNCTION 0x0040c0c8 fcn.0040c0c8 ===
+pdf @ 0x0040c0c8
+echo === FUNCTION 0x0040c41c fcn.0040c41c ===
+pdf @ 0x0040c41c
+echo === FUNCTION 0x0040c4c8 fcn.0040c4c8 ===
+pdf @ 0x0040c4c8
+echo === FUNCTION 0x0040c50c fcn.0040c50c ===
+pdf @ 0x0040c50c
+echo === FUNCTION 0x00408744 fcn.00408744 ===
+pdf @ 0x00408744
+echo === FUNCTION 0x0040c5a4 fcn.0040c5a4 ===
+pdf @ 0x0040c5a4
+echo === FUNCTION 0x0040bf78 fcn.0040bf78 ===
+pdf @ 0x0040bf78
+echo === FUNCTION 0x00402eb0 fcn.00402eb0 ===
+pdf @ 0x00402eb0
+echo === FUNCTION 0x0040c864 fcn.0040c864 ===
+pdf @ 0x0040c864
+echo === FUNCTION 0x004067c0 fcn.004067c0 ===
+pdf @ 0x004067c0
+echo === FUNCTION 0x00406768 sub.kernel32.dll_CreateEventW ===
+pdf @ 0x00406768
+echo === FUNCTION 0x00406944 sub.kernel32.dll_ResetEvent ===
+pdf @ 0x00406944
+echo === FUNCTION 0x004067d8 sub.kernel32.dll_InterlockedExchange ===
+pdf @ 0x004067d8
+echo === FUNCTION 0x00406750 sub.kernel32.dll_CloseHandle_1 ===
+pdf @ 0x00406750
+echo === FUNCTION 0x0040c9d0 fcn.0040c9d0 ===
+pdf @ 0x0040c9d0
+echo === FUNCTION 0x0040c9b0 fcn.0040c9b0 ===
+pdf @ 0x0040c9b0
+echo === FUNCTION 0x0040695c sub.kernel32.dll_SetEvent ===
+pdf @ 0x0040695c
+echo === FUNCTION 0x004069a4 sub.kernel32.dll_WaitForSingleObject ===
+pdf @ 0x004069a4
+echo === FUNCTION 0x00406974 sub.kernel32.dll_SignalObjectAndWait ===
+pdf @ 0x00406974
+echo === FUNCTION 0x0040cb2c fcn.0040cb2c ===
+pdf @ 0x0040cb2c
+echo === FUNCTION 0x0040cb5c fcn.0040cb5c ===
+pdf @ 0x0040cb5c
+echo === FUNCTION 0x004068f4 sub.kernel32.dll_GetVersionExW ===
+pdf @ 0x004068f4
+echo === FUNCTION 0x0040cdbc fcn.0040cdbc ===
+pdf @ 0x0040cdbc
+echo === FUNCTION 0x0040ccdc fcn.0040ccdc ===
+pdf @ 0x0040ccdc
+echo === FUNCTION 0x0040cdc4 fcn.0040cdc4 ===
+pdf @ 0x0040cdc4
+echo === FUNCTION 0x0040d0e4 fcn.0040d0e4 ===
+pdf @ 0x0040d0e4
+echo === FUNCTION 0x00408a28 fcn.00408a28 ===
+pdf @ 0x00408a28
+echo === FUNCTION 0x004067e0 sub.kernel32.dll_GetCPInfo ===
+pdf @ 0x004067e0
+echo === FUNCTION 0x004069e4 sub.user32.dll_GetSystemMetrics ===
+pdf @ 0x004069e4
+echo === FUNCTION 0x0040d364 fcn.0040d364 ===
+pdf @ 0x0040d364
+echo === FUNCTION 0x0040d3c0 fcn.0040d3c0 ===
+pdf @ 0x0040d3c0
+echo === FUNCTION 0x0040b858 fcn.0040b858 ===
+pdf @ 0x0040b858
+echo === FUNCTION 0x0040ba30 fcn.0040ba30 ===
+pdf @ 0x0040ba30
+echo === FUNCTION 0x0040b7f0 fcn.0040b7f0 ===
+pdf @ 0x0040b7f0
+echo === FUNCTION 0x0040bae4 fcn.0040bae4 ===
+pdf @ 0x0040bae4
+echo === FUNCTION 0x0040692c sub.kernel32.dll_MultiByteToWideChar_1 ===
+pdf @ 0x0040692c
+echo === FUNCTION 0x004069c4 sub.user32.dll_CharUpperBuffW ===
+pdf @ 0x004069c4
+echo === FUNCTION 0x0040d94c fcn.0040d94c ===
+pdf @ 0x0040d94c
+echo === FUNCTION 0x004059e4 fcn.004059e4 ===
+pdf @ 0x004059e4
+echo === FUNCTION 0x00406850 sub.kernel32.dll_GetModuleHandleW_2 ===
+pdf @ 0x00406850
+echo === FUNCTION 0x00406860 fcn.00406860 ===
+pdf @ 0x00406860
+echo === FUNCTION 0x00406954 sub.kernel32.dll_SetErrorMode ===
+pdf @ 0x00406954
+echo === FUNCTION 0x00406914 sub.kernel32.dll_LoadLibraryW ===
+pdf @ 0x00406914
+echo === FUNCTION 0x0040dc08 fcn.0040dc08 ===
+pdf @ 0x0040dc08
+echo === FUNCTION 0x00406244 fcn.00406244 ===
+pdf @ 0x00406244
+echo === FUNCTION 0x0040dbd8 fcn.0040dbd8 ===
+pdf @ 0x0040dbd8
+echo === FUNCTION 0x0040daa4 fcn.0040daa4 ===
+pdf @ 0x0040daa4
+echo === FUNCTION 0x0040cb88 fcn.0040cb88 ===
+pdf @ 0x0040cb88
+echo === FUNCTION 0x0040c904 fcn.0040c904 ===
+pdf @ 0x0040c904
+echo === FUNCTION 0x0040e6d0 fcn.0040e6d0 ===
+pdf @ 0x0040e6d0
+echo === FUNCTION 0x0040e1fc fcn.0040e1fc ===
+pdf @ 0x0040e1fc
+echo === FUNCTION 0x00405174 fcn.00405174 ===
+pdf @ 0x00405174
+echo === FUNCTION 0x0040e5e4 fcn.0040e5e4 ===
+pdf @ 0x0040e5e4
+echo === FUNCTION 0x0040e1f4 fcn.0040e1f4 ===
+pdf @ 0x0040e1f4
+echo === FUNCTION 0x0040e294 fcn.0040e294 ===
+pdf @ 0x0040e294
+echo === FUNCTION 0x00406828 sub.kernel32.dll_GetFullPathNameW ===
+pdf @ 0x00406828
+echo === FUNCTION 0x0040e49c fcn.0040e49c ===
+pdf @ 0x0040e49c
+echo === FUNCTION 0x0040e754 fcn.0040e754 ===
+pdf @ 0x0040e754
+echo === FUNCTION 0x0040e760 fcn.0040e760 ===
+pdf @ 0x0040e760
+echo === FUNCTION 0x00406818 sub.kernel32.dll_GetFileAttributesW ===
+pdf @ 0x00406818
+echo === FUNCTION 0x0040e848 fcn.0040e848 ===
+pdf @ 0x0040e848
+echo === FUNCTION 0x00406808 sub.kernel32.dll_GetEnvironmentVariableW ===
+pdf @ 0x00406808
+echo === FUNCTION 0x0040ec94 fcn.0040ec94 ===
+pdf @ 0x0040ec94
+echo === FUNCTION 0x0040e920 fcn.0040e920 ===
+pdf @ 0x0040e920
+echo === FUNCTION 0x00405570 fcn.00405570 ===
+pdf @ 0x00405570
+echo === FUNCTION 0x004067e8 sub.kernel32.dll_GetCommandLineW_1 ===
+pdf @ 0x004067e8
+echo === FUNCTION 0x0040e96c fcn.0040e96c ===
+pdf @ 0x0040e96c
+echo === FUNCTION 0x004068fc sub.kernel32.dll_GetWindowsDirectoryW ===
+pdf @ 0x004068fc
+echo === FUNCTION 0x00408a88 fcn.00408a88 ===
+pdf @ 0x00408a88
+echo === FUNCTION 0x0040e8c0 fcn.0040e8c0 ===
+pdf @ 0x0040e8c0
+echo === FUNCTION 0x0040e89c fcn.0040e89c ===
+pdf @ 0x0040e89c
+echo === FUNCTION 0x0040eb54 fcn.0040eb54 ===
+pdf @ 0x0040eb54
+echo === FUNCTION 0x0040e57c fcn.0040e57c ===
+pdf @ 0x0040e57c
+echo === FUNCTION 0x0040e1a8 fcn.0040e1a8 ===
+pdf @ 0x0040e1a8
+echo === FUNCTION 0x00406748 sub.advapi32.dll_RegQueryValueExW_1 ===
+pdf @ 0x00406748
+echo === FUNCTION 0x0040c080 fcn.0040c080 ===
+pdf @ 0x0040c080
+echo === FUNCTION 0x0040ecd4 fcn.0040ecd4 ===
+pdf @ 0x0040ecd4
+echo === FUNCTION 0x00406740 sub.advapi32.dll_RegOpenKeyExW_1 ===
+pdf @ 0x00406740
+echo === FUNCTION 0x0040ee30 fcn.0040ee30 ===
+pdf @ 0x0040ee30
+echo === FUNCTION 0x0040ee24 fcn.0040ee24 ===
+pdf @ 0x0040ee24
+echo === FUNCTION 0x00406738 sub.advapi32.dll_RegCloseKey_1 ===
+pdf @ 0x00406738
+echo === FUNCTION 0x0040f06c fcn.0040f06c ===
+pdf @ 0x0040f06c
+echo === FUNCTION 0x0040f128 fcn.0040f128 ===
+pdf @ 0x0040f128
+echo === FUNCTION 0x0040f2d4 fcn.0040f2d4 ===
+pdf @ 0x0040f2d4
+echo === FUNCTION 0x0040384c fcn.0040384c ===
+pdf @ 0x0040384c
+echo === FUNCTION 0x0040f388 fcn.0040f388 ===
+pdf @ 0x0040f388
+echo === FUNCTION 0x00406830 sub.kernel32.dll_GetLastError ===
+pdf @ 0x00406830
+echo === FUNCTION 0x00406770 sub.kernel32.dll_CreateFileW ===
+pdf @ 0x00406770
+echo === FUNCTION 0x00406964 sub.kernel32.dll_SetFilePointer ===
+pdf @ 0x00406964
+echo === FUNCTION 0x00406820 sub.kernel32.dll_GetFileSize ===
+pdf @ 0x00406820
+echo === FUNCTION 0x00406934 sub.kernel32.dll_ReadFile ===
+pdf @ 0x00406934
+echo === FUNCTION 0x0040694c sub.kernel32.dll_SetEndOfFile ===
+pdf @ 0x0040694c
+echo === FUNCTION 0x0040f854 fcn.0040f854 ===
+pdf @ 0x0040f854
+echo === FUNCTION 0x0040f888 fcn.0040f888 ===
+pdf @ 0x0040f888
+echo === FUNCTION 0x0040f8dc fcn.0040f8dc ===
+pdf @ 0x0040f8dc
+echo === FUNCTION 0x0040e19c fcn.0040e19c ===
+pdf @ 0x0040e19c
+echo === FUNCTION 0x0040e17c fcn.0040e17c ===
+pdf @ 0x0040e17c
+echo === FUNCTION 0x0040f39c fcn.0040f39c ===
+pdf @ 0x0040f39c
+echo === FUNCTION 0x0040fb6c fcn.0040fb6c ===
+pdf @ 0x0040fb6c
+echo === FUNCTION 0x0040fc3c fcn.0040fc3c ===
+pdf @ 0x0040fc3c
+echo === FUNCTION 0x0040fed4 fcn.0040fed4 ===
+pdf @ 0x0040fed4
+echo === FUNCTION 0x0040698c sub.kernel32.dll_VirtualFree_1 ===
+pdf @ 0x0040698c
+echo === FUNCTION 0x0040fe14 fcn.0040fe14 ===
+pdf @ 0x0040fe14
+echo === FUNCTION 0x00410b18 fcn.00410b18 ===
+pdf @ 0x00410b18
+echo === FUNCTION 0x00406984 sub.kernel32.dll_VirtualAlloc_1 ===
+pdf @ 0x00406984
+echo === FUNCTION 0x00410b68 fcn.00410b68 ===
+pdf @ 0x00410b68
+echo === FUNCTION 0x0040ff2c fcn.0040ff2c ===
+pdf @ 0x0040ff2c
+echo === FUNCTION 0x0041047c fcn.0041047c ===
+pdf @ 0x0041047c
+echo === FUNCTION 0x0040fd9c fcn.0040fd9c ===
+pdf @ 0x0040fd9c
+echo === FUNCTION 0x004100f4 fcn.004100f4 ===
+pdf @ 0x004100f4
+echo === FUNCTION 0x004101d4 fcn.004101d4 ===
+pdf @ 0x004101d4
+echo === FUNCTION 0x0041025c fcn.0041025c ===
+pdf @ 0x0041025c
+echo === FUNCTION 0x00410134 fcn.00410134 ===
+pdf @ 0x00410134
+echo === FUNCTION 0x00410310 fcn.00410310 ===
+pdf @ 0x00410310
+echo === FUNCTION 0x004102e4 fcn.004102e4 ===
+pdf @ 0x004102e4
+echo === FUNCTION 0x00410384 fcn.00410384 ===
+pdf @ 0x00410384
+echo === FUNCTION 0x004102a0 fcn.004102a0 ===
+pdf @ 0x004102a0
+echo === FUNCTION 0x00410174 fcn.00410174 ===
+pdf @ 0x00410174
+echo === FUNCTION 0x004103fc fcn.004103fc ===
+pdf @ 0x004103fc
+echo === FUNCTION 0x0040fc98 fcn.0040fc98 ===
+pdf @ 0x0040fc98
+echo === FUNCTION 0x00404910 fcn.00404910 ===
+pdf @ 0x00404910
+echo === FUNCTION 0x00404a90 fcn.00404a90 ===
+pdf @ 0x00404a90
+echo === FUNCTION 0x00410ef8 fcn.00410ef8 ===
+pdf @ 0x00410ef8
+echo === FUNCTION 0x00411068 fcn.00411068 ===
+pdf @ 0x00411068
+echo === FUNCTION 0x004110d8 fcn.004110d8 ===
+pdf @ 0x004110d8
+echo === FUNCTION 0x004110bc fcn.004110bc ===
+pdf @ 0x004110bc
+echo === FUNCTION 0x0040696c sub.kernel32.dll_SetLastError ===
+pdf @ 0x0040696c
+echo === FUNCTION 0x00411294 fcn.00411294 ===
+pdf @ 0x00411294
+echo === FUNCTION 0x00406788 sub.kernel32.dll_DeleteFileW ===
+pdf @ 0x00406788
+echo === FUNCTION 0x004112d0 fcn.004112d0 ===
+pdf @ 0x004112d0
+echo === FUNCTION 0x0040e8b0 fcn.0040e8b0 ===
+pdf @ 0x0040e8b0
+echo === FUNCTION 0x004053f0 fcn.004053f0 ===
+pdf @ 0x004053f0
+echo === FUNCTION 0x004030ec fcn.004030ec ===
+pdf @ 0x004030ec
+echo === FUNCTION 0x00411098 fcn.00411098 ===
+pdf @ 0x00411098
+echo === FUNCTION 0x004113f8 fcn.004113f8 ===
+pdf @ 0x004113f8
+echo === FUNCTION 0x00411358 fcn.00411358 ===
+pdf @ 0x00411358
+echo === FUNCTION 0x0040eb80 fcn.0040eb80 ===
+pdf @ 0x0040eb80
+echo === FUNCTION 0x00411470 fcn.00411470 ===
+pdf @ 0x00411470
+echo === FUNCTION 0x00406760 sub.kernel32.dll_CreateDirectoryW ===
+pdf @ 0x00406760
+echo === FUNCTION 0x0040833c fcn.0040833c ===
+pdf @ 0x0040833c
+echo === FUNCTION 0x004067f0 sub.kernel32.dll_GetCurrentProcess ===
+pdf @ 0x004067f0
+echo === FUNCTION 0x00406730 sub.advapi32.dll_OpenProcessToken ===
+pdf @ 0x00406730
+echo === FUNCTION 0x00406728 sub.advapi32.dll_LookupPrivilegeValueW ===
+pdf @ 0x00406728
+echo === FUNCTION 0x004116a8 sub.advapi32.dll_AdjustTokenPrivileges ===
+pdf @ 0x004116a8
+echo === FUNCTION 0x004069dc sub.user32.dll_ExitWindowsEx ===
+pdf @ 0x004069dc
+echo === FUNCTION 0x0040da9c sub.kernel32.dll_Sleep_1 ===
+pdf @ 0x0040da9c
+echo === FUNCTION 0x004112e0 fcn.004112e0 ===
+pdf @ 0x004112e0
+echo === FUNCTION 0x004117d0 sub.oleaut32.dll_VariantChangeType ===
+pdf @ 0x004117d0
+echo === FUNCTION 0x004083a4 fcn.004083a4 ===
+pdf @ 0x004083a4
+echo === FUNCTION 0x004099d0 fcn.004099d0 ===
+pdf @ 0x004099d0
+echo === FUNCTION 0x00409960 fcn.00409960 ===
+pdf @ 0x00409960
+echo === FUNCTION 0x0040b66c fcn.0040b66c ===
+pdf @ 0x0040b66c
+echo === FUNCTION 0x00409a40 fcn.00409a40 ===
+pdf @ 0x00409a40
+echo === FUNCTION 0x00408574 fcn.00408574 ===
+pdf @ 0x00408574
+echo === FUNCTION 0x00409914 fcn.00409914 ===
+pdf @ 0x00409914
+echo === FUNCTION 0x0040aa78 fcn.0040aa78 ===
+pdf @ 0x0040aa78
+echo === FUNCTION 0x0040861c fcn.0040861c ===
+pdf @ 0x0040861c
+echo === FUNCTION 0x00411c40 fcn.00411c40 ===
+pdf @ 0x00411c40
+echo === FUNCTION 0x00414528 fcn.00414528 ===
+pdf @ 0x00414528
+echo === FUNCTION 0x00412688 fcn.00412688 ===
+pdf @ 0x00412688
+echo === FUNCTION 0x00412778 fcn.00412778 ===
+pdf @ 0x00412778
+echo === FUNCTION 0x0040b754 fcn.0040b754 ===
+pdf @ 0x0040b754
+echo === FUNCTION 0x004128bc fcn.004128bc ===
+pdf @ 0x004128bc
+echo === FUNCTION 0x004126dc fcn.004126dc ===
+pdf @ 0x004126dc
+echo === FUNCTION 0x004127cc fcn.004127cc ===
+pdf @ 0x004127cc
+echo === FUNCTION 0x00412bd4 fcn.00412bd4 ===
+pdf @ 0x00412bd4
+echo === FUNCTION 0x00412b10 fcn.00412b10 ===
+pdf @ 0x00412b10
+echo === FUNCTION 0x00411c28 sub.oleaut32.dll_SafeArrayGetLBound ===
+pdf @ 0x00411c28
+echo === FUNCTION 0x00411c30 sub.oleaut32.dll_SafeArrayGetUBound ===
+pdf @ 0x00411c30
+echo === FUNCTION 0x00412ba4 fcn.00412ba4 ===
+pdf @ 0x00412ba4
+echo === FUNCTION 0x00411c38 sub.oleaut32.dll_SafeArrayPtrOfIndex ===
+pdf @ 0x00411c38
+echo === FUNCTION 0x00412e40 fcn.00412e40 ===
+pdf @ 0x00412e40
+echo === FUNCTION 0x00412dac fcn.00412dac ===
+pdf @ 0x00412dac
+echo === FUNCTION 0x004117c0 sub.oleaut32.dll_VariantClear ===
+pdf @ 0x004117c0
+echo === FUNCTION 0x00412c30 fcn.00412c30 ===
+pdf @ 0x00412c30
+echo === FUNCTION 0x004149c8 fcn.004149c8 ===
+pdf @ 0x004149c8
+echo === FUNCTION 0x004117b8 sub.oleaut32.dll_VariantInit ===
+pdf @ 0x004117b8
+echo === FUNCTION 0x00412e8c fcn.00412e8c ===
+pdf @ 0x00412e8c
+echo === FUNCTION 0x00411c20 sub.oleaut32.dll_SafeArrayCreate ===
+pdf @ 0x00411c20
+echo === FUNCTION 0x00412868 fcn.00412868 ===
+pdf @ 0x00412868
+echo === FUNCTION 0x00412e5c fcn.00412e5c ===
+pdf @ 0x00412e5c
+echo === FUNCTION 0x004117c8 sub.oleaut32.dll_VariantCopy ===
+pdf @ 0x004117c8
+echo === FUNCTION 0x00413188 fcn.00413188 ===
+pdf @ 0x00413188
+echo === FUNCTION 0x00412ee8 fcn.00412ee8 ===
+pdf @ 0x00412ee8
+echo === FUNCTION 0x004130bc fcn.004130bc ===
+pdf @ 0x004130bc
+echo === FUNCTION 0x00412b1c fcn.00412b1c ===
+pdf @ 0x00412b1c
+echo === FUNCTION 0x00407d84 fcn.00407d84 ===
+pdf @ 0x00407d84
+echo === FUNCTION 0x00407cbc fcn.00407cbc ===
+pdf @ 0x00407cbc
+echo === FUNCTION 0x004134a8 fcn.004134a8 ===
+pdf @ 0x004134a8
+echo === FUNCTION 0x00408130 fcn.00408130 ===
+pdf @ 0x00408130
+echo === FUNCTION 0x004098e4 fcn.004098e4 ===
+pdf @ 0x004098e4
+echo === FUNCTION 0x004131cc fcn.004131cc ===
+pdf @ 0x004131cc
+echo === FUNCTION 0x004049d0 fcn.004049d0 ===
+pdf @ 0x004049d0
+echo === FUNCTION 0x00413204 fcn.00413204 ===
+pdf @ 0x00413204
+echo === FUNCTION 0x00404d3c fcn.00404d3c ===
+pdf @ 0x00404d3c
+echo === FUNCTION 0x0041323c fcn.0041323c ===
+pdf @ 0x0041323c
+echo === FUNCTION 0x00408150 fcn.00408150 ===
+pdf @ 0x00408150
+echo === FUNCTION 0x00413304 fcn.00413304 ===
+pdf @ 0x00413304
+echo === FUNCTION 0x004133bc fcn.004133bc ===
+pdf @ 0x004133bc
+echo === FUNCTION 0x00413420 fcn.00413420 ===
+pdf @ 0x00413420
+echo === FUNCTION 0x00413d00 fcn.00413d00 ===
+pdf @ 0x00413d00
+echo === FUNCTION 0x00413af4 fcn.00413af4 ===
+pdf @ 0x00413af4
+echo === FUNCTION 0x00404d00 fcn.00404d00 ===
+pdf @ 0x00404d00
+echo === FUNCTION 0x00413bc0 fcn.00413bc0 ===
+pdf @ 0x00413bc0
+echo === FUNCTION 0x00404cc4 fcn.00404cc4 ===
+pdf @ 0x00404cc4
+echo === FUNCTION 0x00413c24 fcn.00413c24 ===
+pdf @ 0x00413c24
+echo === FUNCTION 0x00408364 fcn.00408364 ===
+pdf @ 0x00408364
+echo === FUNCTION 0x004146dc fcn.004146dc ===
+pdf @ 0x004146dc
+echo === FUNCTION 0x00406790 sub.kernel32.dll_EnterCriticalSection ===
+pdf @ 0x00406790
+echo === FUNCTION 0x0040690c sub.kernel32.dll_LeaveCriticalSection ===
+pdf @ 0x0040690c
+echo === FUNCTION 0x00414950 fcn.00414950 ===
+pdf @ 0x00414950
+echo === FUNCTION 0x00414948 fcn.00414948 ===
+pdf @ 0x00414948
+echo === FUNCTION 0x00412b50 fcn.00412b50 ===
+pdf @ 0x00412b50
+echo === FUNCTION 0x00414958 fcn.00414958 ===
+pdf @ 0x00414958
+echo === FUNCTION 0x00403944 fcn.00403944 ===
+pdf @ 0x00403944
+echo === FUNCTION 0x00414724 fcn.00414724 ===
+pdf @ 0x00414724
+echo === FUNCTION 0x00406780 sub.kernel32.dll_DeleteCriticalSection ===
+pdf @ 0x00406780
+echo === FUNCTION 0x00412e54 fcn.00412e54 ===
+pdf @ 0x00412e54
+echo === FUNCTION 0x0040f0ac fcn.0040f0ac ===
+pdf @ 0x0040f0ac
+echo === FUNCTION 0x0040ea4c fcn.0040ea4c ===
+pdf @ 0x0040ea4c
+echo === FUNCTION 0x0040eaac fcn.0040eaac ===
+pdf @ 0x0040eaac
+echo === FUNCTION 0x00407dfc fcn.00407dfc ===
+pdf @ 0x00407dfc
+echo === FUNCTION 0x0041118c fcn.0041118c ===
+pdf @ 0x0041118c
+echo === FUNCTION 0x00414d60 fcn.00414d60 ===
+pdf @ 0x00414d60
+echo === FUNCTION 0x0040ee58 fcn.0040ee58 ===
+pdf @ 0x0040ee58
+echo === FUNCTION 0x004068ec sub.kernel32.dll_GetUserDefaultLangID ===
+pdf @ 0x004068ec
+echo === FUNCTION 0x004069b4 sub.user32.dll_CallWindowProcW ===
+pdf @ 0x004069b4
+echo === FUNCTION 0x00406a14 sub.user32.dll_TranslateMessage ===
+pdf @ 0x00406a14
+echo === FUNCTION 0x004069d4 sub.user32.dll_DispatchMessageW ===
+pdf @ 0x004069d4
+echo === FUNCTION 0x00406a04 sub.user32.dll_PeekMessageW ===
+pdf @ 0x00406a04
+echo === FUNCTION 0x00406778 sub.kernel32.dll_CreateProcessW ===
+pdf @ 0x00406778
+echo === FUNCTION 0x00414afc fcn.00414afc ===
+pdf @ 0x00414afc
+echo === FUNCTION 0x00414ef4 fcn.00414ef4 ===
+pdf @ 0x00414ef4
+echo === FUNCTION 0x004069fc sub.user32.dll_MsgWaitForMultipleObjects ===
+pdf @ 0x004069fc
+echo === FUNCTION 0x00406810 sub.kernel32.dll_GetExitCodeProcess ===
+pdf @ 0x00406810
+echo === FUNCTION 0x004068dc sub.kernel32.dll_GetSystemInfo_1 ===
+pdf @ 0x004068dc
+echo === FUNCTION 0x00406994 sub.kernel32.dll_VirtualProtect ===
+pdf @ 0x00406994
+echo === FUNCTION 0x00415108 fcn.00415108 ===
+pdf @ 0x00415108
+echo === FUNCTION 0x004067a0 sub.kernel32.dll_FindResourceW ===
+pdf @ 0x004067a0
+echo === FUNCTION 0x00415028 fcn.00415028 ===
+pdf @ 0x00415028
+echo === FUNCTION 0x0040697c sub.kernel32.dll_SizeofResource ===
+pdf @ 0x0040697c
+echo === FUNCTION 0x0040691c sub.kernel32.dll_LoadResource ===
+pdf @ 0x0040691c
+echo === FUNCTION 0x00406924 sub.kernel32.dll_LockResource ===
+pdf @ 0x00406924
+echo === FUNCTION 0x00402be8 fcn.00402be8 ===
+pdf @ 0x00402be8
+echo === FUNCTION 0x00406568 fcn.00406568 ===
+pdf @ 0x00406568
+echo === FUNCTION 0x004036cc fcn.004036cc ===
+pdf @ 0x004036cc
+echo === FUNCTION 0x004036fc fcn.004036fc ===
+pdf @ 0x004036fc
+echo === FUNCTION 0x00401100 sub.kernel32.dll_GetCommandLineW ===
+pdf @ 0x00401100
+echo === FUNCTION 0x004011c8 fcn.004011c8 ===
+pdf @ 0x004011c8
+echo === FUNCTION 0x00406560 sub.kernel32.dll_GetACP ===
+pdf @ 0x00406560
+echo === FUNCTION 0x004011a0 sub.kernel32.dll_GetCurrentThreadId ===
+pdf @ 0x004011a0
+echo === FUNCTION 0x0040657c fcn.0040657c ===
+pdf @ 0x0040657c
+echo === FUNCTION 0x00406ac0 sub.comctl32.dll_InitCommonControls ===
+pdf @ 0x00406ac0
+echo === FUNCTION 0x004044b8 fcn.004044b8 ===
+pdf @ 0x004044b8
+echo === FUNCTION 0x004044fc fcn.004044fc ===
+pdf @ 0x004044fc
+echo === FUNCTION 0x0040c874 fcn.0040c874 ===
+pdf @ 0x0040c874
+echo === FUNCTION 0x0040cb20 fcn.0040cb20 ===
+pdf @ 0x0040cb20
+echo === FUNCTION 0x00406224 fcn.00406224 ===
+pdf @ 0x00406224
+echo === FUNCTION 0x0040cbc0 fcn.0040cbc0 ===
+pdf @ 0x0040cbc0
+echo === FUNCTION 0x0040dac8 fcn.0040dac8 ===
+pdf @ 0x0040dac8
+echo === FUNCTION 0x0040d478 fcn.0040d478 ===
+pdf @ 0x0040d478
+echo === FUNCTION 0x0040db54 fcn.0040db54 ===
+pdf @ 0x0040db54
+echo === FUNCTION 0x00411c6c fcn.00411c6c ===
+pdf @ 0x00411c6c
+echo === FUNCTION 0x004146f4 fcn.004146f4 ===
+pdf @ 0x004146f4
+echo === FUNCTION 0x00406904 sub.kernel32.dll_InitializeCriticalSection ===
+pdf @ 0x00406904
+echo === FUNCTION 0x004066e4 fcn.004066e4 ===
+pdf @ 0x004066e4
+echo === FUNCTION 0x00415110 fcn.00415110 ===
+pdf @ 0x00415110
+echo === FUNCTION 0x00414c20 fcn.00414c20 ===
+pdf @ 0x00414c20
+echo === FUNCTION 0x0040f3dc fcn.0040f3dc ===
+pdf @ 0x0040f3dc
+echo === FUNCTION 0x004151e4 fcn.004151e4 ===
+pdf @ 0x004151e4
+echo === FUNCTION 0x0040f3c4 fcn.0040f3c4 ===
+pdf @ 0x0040f3c4
+echo === FUNCTION 0x0040f9b8 fcn.0040f9b8 ===
+pdf @ 0x0040f9b8
+echo === FUNCTION 0x00410b78 fcn.00410b78 ===
+pdf @ 0x00410b78
+echo === FUNCTION 0x00402df4 fcn.00402df4 ===
+pdf @ 0x00402df4
+echo === FUNCTION 0x0040c060 fcn.0040c060 ===
+pdf @ 0x0040c060
+echo === FUNCTION 0x004030c4 fcn.004030c4 ===
+pdf @ 0x004030c4
+echo === FUNCTION 0x0041158c fcn.0041158c ===
+pdf @ 0x0041158c
+echo === FUNCTION 0x0040e6a8 fcn.0040e6a8 ===
+pdf @ 0x0040e6a8
+echo === FUNCTION 0x0040e210 fcn.0040e210 ===
+pdf @ 0x0040e210
+echo === FUNCTION 0x0040f8f4 fcn.0040f8f4 ===
+pdf @ 0x0040f8f4
+echo === FUNCTION 0x0040f5b4 fcn.0040f5b4 ===
+pdf @ 0x0040f5b4
+echo === FUNCTION 0x00406a24 fcn.00406a24 ===
+pdf @ 0x00406a24
+echo === FUNCTION 0x00406a0c sub.user32.dll_SetWindowLongW ===
+pdf @ 0x00406a0c
+echo === FUNCTION 0x0040e9fc fcn.0040e9fc ===
+pdf @ 0x0040e9fc
+echo === FUNCTION 0x00414f20 fcn.00414f20 ===
+pdf @ 0x00414f20
+echo === FUNCTION 0x00411754 fcn.00411754 ===
+pdf @ 0x00411754
+echo === FUNCTION 0x0040693c sub.kernel32.dll_RemoveDirectoryW ===
+pdf @ 0x0040693c
+echo === FUNCTION 0x004069cc sub.user32.dll_DestroyWindow ===
+pdf @ 0x004069cc
+echo === FUNCTION 0x004116b0 fcn.004116b0 ===
+pdf @ 0x004116b0
+echo === FUNCTION 0x00414bb0 fcn.00414bb0 ===
+pdf @ 0x00414bb0
