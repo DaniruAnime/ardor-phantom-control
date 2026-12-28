@@ -368,10 +368,16 @@ def test_matugen_sync_passes_resolved_color_to_main_rgb_writer(
         encoding="utf-8",
     )
     calls = []
+    kwargs_expected = {"ack_timeout": 2.0, "readback_timeout": 1.0}
     monkeypatch.setattr(
         cli,
         "set_main_rgb_color",
-        lambda color, **kwargs: calls.append((color, kwargs)) or 0,
+        lambda color, **kwargs: calls.append(("main", color, kwargs)) or 0,
+    )
+    monkeypatch.setattr(
+        cli,
+        "set_dpi_indicator_color",
+        lambda color, **kwargs: calls.append(("dpi", color, kwargs)) or 0,
     )
     monkeypatch.setattr(
         sys,
@@ -388,5 +394,51 @@ def test_matugen_sync_passes_resolved_color_to_main_rgb_writer(
     )
 
     assert main() == 0
-    assert calls == [("#0A0B0C", {"ack_timeout": 2.0, "readback_timeout": 1.0})]
-    assert "Цвет Accent: #0A0B0C" in capsys.readouterr().out
+    assert calls == [
+        ("main", "#0A0B0C", kwargs_expected),
+        ("dpi", "#0A0B0C", kwargs_expected),
+    ]
+    output = capsys.readouterr().out
+    assert "Цвет Accent: #0A0B0C" in output
+    assert "Main RGB и настроенные DPI-индикаторы" in output
+
+
+
+def test_matugen_sync_stops_before_dpi_when_main_rgb_failed(
+    tmp_path, monkeypatch, capsys
+):
+    from phantom_control import cli
+
+    palette = tmp_path / "matugen.conf"
+    palette.write_text(
+        "[ColorScheme]\n"
+        + "\n".join(
+            f"{key}=" + ", ".join(["#FF0A0B0C"] * 22)
+            for key in ("active_colors", "inactive_colors", "disabled_colors")
+        )
+        + "\n",
+        encoding="utf-8",
+    )
+    calls = []
+    monkeypatch.setattr(
+        cli,
+        "set_main_rgb_color",
+        lambda color, **kwargs: calls.append(("main", color)) or 3,
+    )
+    monkeypatch.setattr(
+        cli,
+        "set_dpi_indicator_color",
+        lambda color, **kwargs: calls.append(("dpi", color)) or 0,
+    )
+    monkeypatch.setattr(
+        sys,
+        "argv",
+        [
+            "phantomctl", "matugen-sync", "--palette", str(palette),
+            "--confirm-write",
+        ],
+    )
+
+    assert main() == 3
+    assert calls == [("main", "#0A0B0C")]
+    assert "DPI-индикаторов не запускалась" in capsys.readouterr().out

@@ -75,7 +75,7 @@ pytest -q
 ## С чего начать изучение
 
 1. Откройте **app/phantom-control/README.md**, чтобы узнать о приложении и его текущих ограничениях.
-2. Посмотрите документы в **app/phantom-control/docs/** — там объяснены отдельные настройки.
+2. Посмотрите документы в **app/phantom-control/docs/** — там объяснены отдельные настройки, включая [интеграцию Matugen](app/phantom-control/docs/matugen-integration.md).
 3. Для подробностей о протоколе и адресах памяти откройте **reverse-engineering/REVERSE_ENGINEERING_REPORT.md**.
 4. Дополнительные замечания и история исправлений собраны в **reverse-engineering/MUSEEMBER_REVIEW_NOTES.md**.
 

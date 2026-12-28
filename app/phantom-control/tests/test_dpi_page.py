@@ -81,3 +81,21 @@ def test_dpi_page_reset_restores_factory_template(qapp):
     page.stage_count_spin.setValue(3)
     page.reset_template()
     assert page.current_draft() == DpiSettingsDraft.factory_template()
+
+
+
+def test_dpi_page_matugen_button_requires_a_palette_color(qapp):
+    page = DpiSettingsPage()
+    assert not page.matugen_color_button.isEnabled()
+
+    page.set_matugen_color("#123456")
+    assert page.matugen_color_button.isEnabled()
+    assert "#123456" in page.matugen_color_button.text()
+
+    emitted = []
+    page.apply_matugen_color_requested.connect(emitted.append)
+    page.matugen_color_button.click()
+    assert emitted == ["#123456"]
+
+    page.set_matugen_color(None)
+    assert not page.matugen_color_button.isEnabled()
