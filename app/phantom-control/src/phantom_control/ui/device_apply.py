@@ -10,6 +10,7 @@ from phantom_control.protocol.live_device import (
     apply_button_draft,
     apply_dpi_draft,
     apply_dpi_effect_draft,
+    apply_dpi_indicator_color,
     apply_logo_rgb_draft,
     apply_sensor_draft,
 )
@@ -65,6 +66,7 @@ class DeviceSettingsApplyWorker(QThread):
     _APPLIERS = {
         "dpi": (DpiSettingsDraft, apply_dpi_draft),
         "dpi-effect": (DpiEffectSettingsDraft, apply_dpi_effect_draft),
+        "dpi-indicator-color": (str, apply_dpi_indicator_color),
         "logo": (LightingSettingsDraft, apply_logo_rgb_draft),
         "sensor": (SensorSettingsDraft, apply_sensor_draft),
         "buttons": (ButtonSettingsDraft, apply_button_draft),

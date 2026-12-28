@@ -201,6 +201,7 @@ class MainWindow(QMainWindow):
             lambda: self._start_generic_apply("logo")
         )
         self.dpi_page.apply_requested.connect(lambda: self._start_generic_apply("dpi"))
+        self.dpi_page.apply_matugen_color_requested.connect(self._start_matugen_dpi_indicator_apply)
         self.buttons_page.apply_requested.connect(
             lambda: self._start_generic_apply("buttons")
         )
@@ -477,6 +478,44 @@ class MainWindow(QMainWindow):
         self._apply_worker = worker
         worker.start()
 
+    def _start_matugen_dpi_indicator_apply(self, color: str) -> None:
+        if self._generic_apply_worker is not None and self._generic_apply_worker.isRunning():
+            QMessageBox.information(
+                self,
+                "Запись уже выполняется",
+                "Дождитесь завершения текущей операции с EEPROM.",
+            )
+            return
+        answer = QMessageBox.question(
+            self,
+            "Применить цвет Matugen к DPI-индикаторам?",
+            "Будет открыт только HID-интерфейс управления IF01. "
+            "Программа прочитает количество настроенных DPI-ступеней и таблицу их цветов.\n\n"
+            f"Цвет Matugen: {color}.\n"
+            "Он будет установлен для всех настроенных ступеней, чтобы индикатор сохранял "
+            "цвет темы при переключении DPI. Числа DPI, выбранная ступень и неиспользуемые "
+            "слоты EEPROM останутся без изменений.\n\n"
+            "Перед каждой записью будет выполнен свежий preflight, каждая команда EEPROM "
+            "Write (0x07) отправляется не более одного раза, результат проверяется "
+            "независимым read-back. Продолжить?",
+            QMessageBox.StandardButton.Yes | QMessageBox.StandardButton.Cancel,
+            QMessageBox.StandardButton.Cancel,
+        )
+        if answer != QMessageBox.StandardButton.Yes:
+            return
+
+        worker = DeviceSettingsApplyWorker("dpi-indicator-color", color, parent=self)
+        worker.progress.connect(self._on_generic_progress)
+        worker.succeeded.connect(
+            lambda outcome: self._on_generic_succeeded("dpi-indicator-color", outcome)
+        )
+        worker.failed.connect(
+            lambda message: self._on_generic_failed("dpi-indicator-color", message)
+        )
+        worker.finished.connect(self._on_generic_finished)
+        self._generic_apply_worker = worker
+        worker.start()
+
     def _start_generic_apply(self, kind: str) -> None:
         if self._generic_apply_worker is not None and self._generic_apply_worker.isRunning():
             return
@@ -538,6 +577,32 @@ class MainWindow(QMainWindow):
         self.profile_page.set_status(message)
 
     def _on_generic_succeeded(self, kind: str, outcome) -> None:
+        if kind == "dpi-indicator-color":
+            if outcome.already_current:
+                QMessageBox.information(
+                    self,
+                    "Цвета уже синхронизированы",
+                    "Все настроенные DPI-индикаторы уже используют текущий цвет Matugen. "
+                    "Запись EEPROM не требовалась.",
+                )
+                return
+            result = outcome.result
+            if result is not None and result.verified:
+                QMessageBox.information(
+                    self,
+                    "DPI-индикаторы обновлены",
+                    "Цвет Matugen установлен для всех настроенных DPI-ступеней. "
+                    "Независимый read-back подтвердил запись. Числа DPI и выбранная ступень не менялись.",
+                )
+                return
+            detail = result.error if result is not None else "неизвестный результат"
+            QMessageBox.critical(
+                self,
+                "Цвет DPI не подтверждён",
+                f"{detail}\n\nНе повторяйте запись до отдельного read-only чтения EEPROM.",
+            )
+            return
+
         if outcome.already_current:
             QMessageBox.information(
                 self, "Запись не требовалась",
@@ -558,8 +623,9 @@ class MainWindow(QMainWindow):
         )
 
     def _on_generic_failed(self, kind: str, message: str) -> None:
+        label = "цвета DPI из Matugen" if kind == "dpi-indicator-color" else kind
         QMessageBox.critical(
-            self, f"Ошибка применения {kind}",
+            self, f"Ошибка применения {label}",
             message + "\n\nЕсли запись уже началась, сначала выполните отдельное read-only чтение EEPROM.",
         )
 
@@ -908,6 +974,7 @@ class MainWindow(QMainWindow):
         except KeyError:
             accent = scheme.color("Highlight")
         self.lighting_page.set_matugen_color(accent)
+        self.dpi_page.set_matugen_color(accent)
 
     def _on_theme_status(self, status: str) -> None:
         if self._theme_status is not None:

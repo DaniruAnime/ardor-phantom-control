@@ -27,6 +27,7 @@ from phantom_control.protocol.live_device import (
     apply_dpi_effect_draft,
     apply_logo_rgb_draft,
     apply_sensor_draft,
+    apply_dpi_indicator_color,
 )
 from phantom_control.protocol.live_main_rgb import main_rgb_transaction_lock
 from phantom_control.matugen import MatugenColorError, read_matugen_color
@@ -1028,6 +1029,46 @@ def set_main_rgb_color(
         return 1
 
 
+def set_dpi_indicator_color(
+    color: str,
+    *,
+    ack_timeout: float = 1.0,
+    readback_timeout: float = 1.0,
+) -> int:
+    """Apply one Matugen color to every configured DPI indicator stage."""
+    if not isinstance(color, str) or re.fullmatch(r"#[0-9A-Fa-f]{6}", color) is None:
+        print("Некорректный цвет Matugen для DPI: ожидается #RRGGBB.")
+        return 2
+    try:
+        outcome = apply_dpi_indicator_color(
+            color.upper(),
+            ack_timeout=ack_timeout,
+            readback_timeout=readback_timeout,
+            progress=print,
+        )
+    except (OSError, RuntimeError, ValueError, TypeError, KeyError) as error:
+        print(f"Ошибка DPI-индикаторов Matugen: {type(error).__name__}: {error}")
+        print("Если запись уже началась, не повторяйте её до отдельного read-only чтения EEPROM.")
+        return 1
+
+    if outcome.already_current:
+        print("Все настроенные DPI-индикаторы уже используют этот цвет; запись не требовалась.")
+        return 0
+
+    result = outcome.result
+    assert result is not None
+    print(f"DPI indicator transaction state: {result.state.value}")
+    print(f"EEPROM Write attempts: {result.feature_set_attempts}")
+    if result.verified:
+        print("Все настроенные DPI-индикаторы подтверждены независимым EEPROM read-back.")
+        return 0
+    print(result.error or "EEPROM read-back не подтвердил цвета DPI-индикаторов.")
+    if result.feature_set_attempts:
+        print("Результат записи может быть неоднозначным. Не повторяйте её до read-only capture.")
+        return 3
+    return 1
+
+
 def sync_matugen_palette(
     palette_path: str | None,
     *,
@@ -1054,6 +1095,7 @@ def sync_matugen_palette(
     print(f"Цвет {resolved.role}{fallback}: {resolved.color}")
 
     if dry_run:
+        print("Цель: Main RGB и все настроенные DPI-индикаторы.")
         print("Режим dry-run: HID не открывался, EEPROM не изменялась.")
         return 0
 
@@ -1064,11 +1106,32 @@ def sync_matugen_palette(
         )
         return 2
 
-    return set_main_rgb_color(
+    main_result = set_main_rgb_color(
         resolved.color,
         ack_timeout=ack_timeout,
         readback_timeout=readback_timeout,
     )
+    if main_result != 0:
+        print(
+            "Синхронизация DPI-индикаторов не запускалась, потому что "
+            "этап Main RGB не завершился успешно."
+        )
+        return main_result
+
+    dpi_result = set_dpi_indicator_color(
+        resolved.color,
+        ack_timeout=ack_timeout,
+        readback_timeout=readback_timeout,
+    )
+    if dpi_result != 0:
+        print(
+            "Main RGB обработан, но синхронизация DPI-индикаторов не завершилась. "
+            "Сначала проверь EEPROM read-only; не повторяй запись вслепую."
+        )
+        return dpi_result
+
+    print("Синхронизация Matugen завершена: Main RGB и настроенные DPI-индикаторы.")
+    return 0
 
 
 def main() -> int:
@@ -1229,7 +1292,7 @@ def main() -> int:
 
     matugen_parser = subparsers.add_parser(
         "matugen-sync",
-        help="Извлечь Accent/Highlight из Matugen-палитры и применить Main RGB",
+        help="Извлечь Accent/Highlight из Matugen и применить Main RGB вместе с DPI-индикаторами",
     )
     matugen_parser.add_argument(
         "--palette",
@@ -1252,7 +1315,7 @@ def main() -> int:
     matugen_parser.add_argument(
         "--confirm-write",
         action="store_true",
-        help="Разрешить защищённую Main RGB транзакцию",
+        help="Разрешить защищённые транзакции Main RGB и цветов настроенных DPI-индикаторов",
     )
     matugen_parser.add_argument(
         "--ack-timeout", type=float, default=1.0,

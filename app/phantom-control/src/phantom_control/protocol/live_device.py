@@ -29,7 +29,9 @@ from phantom_control.protocol.write_plans import (
     build_dpi_write_plan,
     build_dpi_effect_write_plan,
     build_logo_rgb_write_plan,
+    build_matugen_dpi_color_write_plan,
     build_sensor_write_plan,
+    encode_dpi_color,
 )
 from phantom_control.protocol.live_main_rgb import main_rgb_transaction_lock
 from phantom_control.transport.hidraw import HidrawTransport
@@ -144,6 +146,20 @@ def apply_dpi_draft(draft: DpiSettingsDraft, **kwargs) -> DeviceLiveApplyOutcome
     )
 
 
+def apply_dpi_indicator_color(color_hex: str, **kwargs) -> DeviceLiveApplyOutcome:
+    """Apply one Matugen color to every configured DPI indicator."""
+    if not isinstance(color_hex, str):
+        raise TypeError("color_hex must be a string")
+    # Validate before opening HID or reading the device.
+    encode_dpi_color(color_hex.upper())
+    return _apply(
+        build_matugen_dpi_color_write_plan,
+        color_hex,
+        snapshot_keys=("dpi_stage_count", "dpi_colors"),
+        **kwargs,
+    )
+
+
 def apply_dpi_effect_draft(
     draft: DpiEffectSettingsDraft,
     **kwargs,
@@ -197,6 +213,7 @@ __all__ = [
     "apply_button_draft",
     "apply_dpi_draft",
     "apply_dpi_effect_draft",
+    "apply_dpi_indicator_color",
     "apply_logo_rgb_draft",
     "apply_sensor_draft",
 ]

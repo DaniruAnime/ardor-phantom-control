@@ -39,12 +39,14 @@ class DpiSettingsPage(QWidget):
 
     draft_changed = Signal(object)
     apply_requested = Signal()
+    apply_matugen_color_requested = Signal(str)
 
     def __init__(self, parent: QWidget | None = None) -> None:
         super().__init__(parent)
         self._building = True
         self._draft = DpiSettingsDraft.factory_template()
         self._device_read_status = "Состояние мыши не считано"
+        self._matugen_color: str | None = None
         self._build_ui()
         self._connect_changes()
         self.set_draft(self._draft)
@@ -173,6 +175,13 @@ class DpiSettingsPage(QWidget):
         self.reset_button.setObjectName("SecondaryButton")
         self.apply_button = QPushButton("Применить DPI к мыши…")
         self.apply_button.setObjectName("PrimaryButton")
+        self.matugen_color_button = QPushButton("Применить цвет Matugen ко всем DPI-индикаторам…")
+        self.matugen_color_button.setObjectName("SecondaryButton")
+        self.matugen_color_button.setEnabled(False)
+        self.matugen_color_button.setToolTip(
+            "Записать цвет Accent из Matugen во все настроенные DPI-индикаторы. "
+            "Числа DPI, выбранная ступень и неиспользуемые слоты останутся без изменений."
+        )
         for button in (
             self.import_ini_button,
             self.import_json_button,
@@ -180,6 +189,7 @@ class DpiSettingsPage(QWidget):
             self.reset_button,
         ):
             actions.addWidget(button)
+        actions.addWidget(self.matugen_color_button)
         actions.addWidget(self.apply_button)
         action_layout.addLayout(actions)
         layout.addWidget(action_card)
@@ -187,7 +197,8 @@ class DpiSettingsPage(QWidget):
         notice = QLabel(
             "Безопасный режим: редактирование, импорт и экспорт работают только с локальными данными. "
             "Запись DPI выполняется только после явного подтверждения, свежего preflight и независимого read-back. "
-            "Активная ступень в этом окне — желаемое значение черновика, а не подтверждённое состояние устройства."
+            "Активная ступень в этом окне — желаемое значение черновика, а не подтверждённое состояние устройства. "
+            "Отдельная операция Matugen меняет только цвета настроенных DPI-индикаторов."
         )
         notice.setObjectName("ReadOnlyNotice")
         notice.setWordWrap(True)
@@ -205,6 +216,7 @@ class DpiSettingsPage(QWidget):
         self.export_button.clicked.connect(self._choose_export_path)
         self.reset_button.clicked.connect(self.reset_template)
         self.apply_button.clicked.connect(self.apply_requested)
+        self.matugen_color_button.clicked.connect(self._request_matugen_color_apply)
 
     @staticmethod
     def _make_cpi_spin(value: int, name: str) -> QSpinBox:
@@ -372,6 +384,31 @@ class DpiSettingsPage(QWidget):
 
     def export_json(self, path: str | Path) -> Path:
         return self.current_draft().save_json(path)
+
+    def set_matugen_color(self, color: str | None) -> None:
+        """Store the latest Matugen accent for an explicit DPI-indicator apply."""
+        normalized: str | None = None
+        if color is not None:
+            parsed = QColor(color)
+            if not parsed.isValid():
+                raise ValueError("Matugen color must be a valid QColor")
+            normalized = parsed.name(QColor.NameFormat.HexRgb).upper()
+        self._matugen_color = normalized
+        if normalized is None:
+            self.matugen_color_button.setText("Цвет Matugen не найден")
+            self.matugen_color_button.setEnabled(False)
+            self.matugen_color_button.setToolTip("Сначала обновите палитру Matugen на странице «Обзор».")
+            return
+        self.matugen_color_button.setText(f"Matugen {normalized} → DPI-индикаторы…")
+        self.matugen_color_button.setEnabled(True)
+        self.matugen_color_button.setToolTip(
+            f"После подтверждения установить {normalized} для всех настроенных DPI-ступеней. "
+            "DPI, активная ступень и неиспользуемые слоты не изменятся."
+        )
+
+    def _request_matugen_color_apply(self) -> None:
+        if self._matugen_color is not None:
+            self.apply_matugen_color_requested.emit(self._matugen_color)
 
     def set_device_read_status(self, status: str) -> None:
         """Update the latest explicit EEPROM read, independently from local draft data."""

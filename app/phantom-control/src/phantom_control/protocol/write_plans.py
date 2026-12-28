@@ -19,6 +19,8 @@ from phantom_control.protocol.eeprom_transaction import (
 )
 from phantom_control.protocol.lighting_draft import LightingSettingsDraft
 from phantom_control.protocol.profiles import (
+    DpiColorTable,
+    DpiStageCount,
     EEPROM_REGIONS,
     LogoRgbProfile,
     MAIN_RGB_BRIGHTNESS_CODES_STANDARD,
@@ -144,6 +146,48 @@ def build_dpi_write_plan(
     if draft.active_stage_index is not None:
         expected["dpi_selection"] = encode_complemented_byte(draft.active_stage_index)
     return _plan(raw=raw, expected=expected, keys=keys, label="DPI")
+
+
+def build_matugen_dpi_color_write_plan(
+    color_hex: str,
+    *,
+    snapshot: Mapping[str, bytes],
+) -> EepromReadModifyWritePlan:
+    """Set every configured DPI stage indicator to one Matugen color."""
+    if not isinstance(color_hex, str):
+        raise TypeError("Matugen DPI color must be a string")
+    encoded_color = encode_dpi_color(color_hex.upper())
+
+    raw_count = bytes(snapshot["dpi_stage_count"])
+    count_profile = DpiStageCount.from_bytes(raw_count)
+    if not 1 <= count_profile.count <= 8:
+        raise ValueError(
+            f"Cannot synchronize DPI indicators: EEPROM reports "
+            f"{count_profile.count} configured stages"
+        )
+
+    raw_colors = bytes(snapshot["dpi_colors"])
+    color_table = DpiColorTable.from_bytes(raw_colors)
+    for index, record in enumerate(color_table.colors[:count_profile.count]):
+        if not record.checksum_valid:
+            raise ValueError(
+                f"DPI indicator color record {index + 1} has an invalid checksum; "
+                "no write plan was created"
+            )
+
+    expected_colors = bytearray(raw_colors)
+    for index in range(count_profile.count):
+        start = index * 4
+        expected_colors[start:start + 4] = encoded_color
+
+    raw = {"dpi_stage_count": raw_count, "dpi_colors": raw_colors}
+    expected = {"dpi_stage_count": raw_count, "dpi_colors": bytes(expected_colors)}
+    return _plan(
+        raw=raw,
+        expected=expected,
+        keys=("dpi_stage_count", "dpi_colors"),
+        label="Matugen DPI indicator colors",
+    )
 
 
 def build_dpi_effect_write_plan(
